@@ -20,7 +20,7 @@
     "naam jaap"
   ],
   "author": "",
-  "license": "ISC",
+  "license": "UNLICENSED",
   "type": "commonjs",
   "dependencies": {
     "@capacitor/android": "^8.0.2",
