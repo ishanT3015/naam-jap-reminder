@@ -99,3 +99,7 @@ android/                         Capacitor Android project + native Java
 voice-server/                    Cloudflare Worker for naam voices
 docs/screenshots/                README images
 ```
+
+## License
+
+© 2026 Ishan. All rights reserved. This code is shared for viewing only and may not be copied, reused or published. See [LICENSE](LICENSE).
