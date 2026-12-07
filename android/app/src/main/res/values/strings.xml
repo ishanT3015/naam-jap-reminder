@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Naam Jap Reminder</string>
+    <string name="title_activity_main">Naam Jap Reminder</string>
+    <string name="package_name">com.naamjaap.app</string>
+    <string name="custom_url_scheme">com.naamjaap.app</string>
+</resources>

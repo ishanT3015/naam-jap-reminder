@@ -1,0 +1,172 @@
+/* The Counter's two looks: Mala (mala.js — 3D beads, sumeru and tassel on canvas)
+   and Ring (the SVG band). */
+/* the canvases reach 16/260 past the ring on every side (292:260): the sumeru's
+   tassel lies outside the loop, wherever round it the sumeru has got to */
+.mala-art {
+    display: none;
+    pointer-events: none;
+    position: absolute;
+    top: calc(-100% * 16 / 260);
+    left: calc(-100% * 16 / 260);
+    width: calc(100% * 292 / 260);
+    height: calc(100% * 292 / 260);
+}
+/* keep the naam above and the stats below clear of the tassel */
+.mala[data-mala-style="beads"] { margin-block: calc(min(88vw, 356px) * .06); }
+.mala[data-mala-style="beads"] .mala-art { display: block; }
+/* no WebGL on this phone: mala.js hides the 3D layer and draws the beads in 2D */
+.mala .mala-art[hidden] { display: none; }
+.mala[data-mala-style="beads"] .mala-svg { visibility: hidden; }
+/* the beads already answer every tap — the expanding ring would cross them */
+.mala[data-mala-style="beads"] .mala-ripple { display: none; }
+.mala .mala-core { touch-action: manipulation; }
+.mala .mala-core:focus-visible { outline: none; }
+
+/* the header: the style button beside reset, both glass circles like Home's
+   moon and gear (styles.css). The style circle wears the current look's own
+   icon (app.js renderStyleButton); its name stays for screen readers. */
+.counter-head-actions { display: flex; align-items: center; gap: 8px; }
+#counterPage .nav-head { z-index: 40; }
+.head-btn.style-btn {
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    display: grid;
+    place-items: center;
+    font-size: 19px;
+    color: var(--ink);
+}
+.style-btn .style-ic { display: block; }
+.style-btn .style-btn-name,
+.style-btn .style-chev { display: none; }
+#counterResetBtn { width: 38px; height: 38px; }
+
+/* ---------- THE RING: SAKURA ----------
+   The Ring is one clean band of soft pink — Sakura (#EC9C9D) drifting a shade
+   either way round the ring. No darker rim, no bright ridge, no glow: simple.
+   Scoped to the Counter's ring; the rest of the app keeps its gold. */
+.mala {
+    --rim-1: #D98587; --rim-2: #B9666A; --rim-3: #D17C7F; --rim-4: #A85A5E;
+    --body-1: #F2A8A9; --body-2: #EC9C9D; --body-3: #E6979A; --body-4: #EFA2A3; --body-5: #E99A9C;
+    --ridge-1: #FFF1F0; --ridge-2: #F9D7D3; --ridge-3: #FFE9E6; --ridge-4: #F2CFCA; --ridge-5: #FFF3F1;
+}
+/* on the Ring, the tap ripple and the rising naam match it */
+.mala[data-mala-style="simple"] { --mala-2: #E39396; }
+body.dark .mala {
+    --rim-1: #E39092; --rim-2: #C8767A; --rim-3: #DD8A8D; --rim-4: #B9686C;
+    --body-1: #F7B3B4; --body-2: #F2A6A7; --body-3: #EC9FA1; --body-4: #F5ADAE; --body-5: #EFA3A5;
+    --ridge-1: #FFF5F4; --ridge-2: #FCE0DC; --ridge-3: #FFEEEB; --ridge-4: #F6D6D1; --ridge-5: #FFF6F5;
+}
+body.dark .mala[data-mala-style="simple"] { --mala-2: #F2A6A7; }
+/* the band is the body's pinks at full width; the rim and the ridge stay off */
+.mala .mala-arc { stroke: url(#goldBody); }
+.mala .mala-body,
+.mala .mala-ridge { display: none; }
+body.dark .mala-gold { filter: none; }
+
+/* ---------- CLOUD and WATER (looks.js) ----------
+   Their canvases reach 14/260 past the ring on every side, like the mala's.
+   While one is drawing, the scene carries .look-live and the SVG ring and the
+   tap ripple step aside — so if its WebGL ever fails, the Ring shows instead. */
+.look-art {
+    display: none;
+    pointer-events: none;
+    position: absolute;
+    top: calc(-100% * 14 / 260);
+    left: calc(-100% * 14 / 260);
+    width: calc(100% * 288 / 260);
+    height: calc(100% * 288 / 260);
+}
+.mala[data-mala-style="cloud"] .look-cloud,
+.mala[data-mala-style="water"] .look-water { display: block; }
+.mala.look-live .mala-svg { visibility: hidden; }
+.mala.look-live .mala-ripple { display: none; }
+
+/* Mandala and Lotus also work on devices without WebGL. */
+.spiritual-art {
+    display: none;
+    pointer-events: none;
+    position: absolute;
+    top: calc(-100% * 14 / 260);
+    left: calc(-100% * 14 / 260);
+    width: calc(100% * 288 / 260);
+    height: calc(100% * 288 / 260);
+}
+.mala[data-mala-style="mandala"] .spiritual-mandala,
+.mala[data-mala-style="lotus"] .spiritual-lotus { display: block; }
+.mala.spiritual-live .mala-svg { visibility: hidden; }
+.mala.spiritual-live .mala-ripple { display: none; }
+.mala[data-mala-style="mandala"] { --mala-2: #AD8A4E; }
+.mala[data-mala-style="lotus"] { --mala-2: #C0829E; }
+.mala[data-mala-style="lotus"].spiritual-live .mala-core {
+    /* Keep the numeral above the flower, but let the entire artwork be tapped. */
+    width: 100%;
+    height: 100%;
+    padding-bottom: 40%;
+}
+body.dark .mala[data-mala-style="mandala"] { --mala-2: #D5B782; }
+body.dark .mala[data-mala-style="lotus"] { --mala-2: #E1A8BF; }
+
+/* ---------- COUNTER STYLE SHEET ---------- */
+.style-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+.style-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 18px 12px 14px;
+    color: var(--ink);
+    background: var(--bg-2);
+    border-radius: 20px;
+    box-shadow: var(--paper-hi), var(--paper-shadow);
+    transition: box-shadow .25s var(--ios), background-color .25s var(--ios);
+    --ps: .96;
+}
+.style-card.active { box-shadow: var(--paper-hi), 0 0 0 2px var(--ink); }
+.style-prev {
+    display: grid;
+    place-items: center;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: var(--bg);
+    box-shadow: inset 0 0 0 1px var(--line);
+    color: var(--ink);
+}
+.style-prev .ic { font-size: 38px; }
+/* each look's own colour on its card */
+.style-card[data-style="beads"] .style-prev { color: #8A3B1C; }
+.style-card[data-style="simple"] .style-prev { color: #E38F92; }
+body.dark .style-card[data-style="beads"] .style-prev { color: #D98A5A; }
+body.dark .style-card[data-style="simple"] .style-prev { color: #F2A6A7; }
+.style-card[data-style="cloud"] .style-prev { color: #8C9DB3; }
+.style-card[data-style="water"] .style-prev { color: #4F9AA8; }
+.style-card[data-style="mandala"] .style-prev { color: #AA854B; }
+.style-card[data-style="lotus"] .style-prev { color: #C0829E; }
+body.dark .style-card[data-style="cloud"] .style-prev { color: #C9D3E0; }
+body.dark .style-card[data-style="water"] .style-prev { color: #8CCAD4; }
+body.dark .style-card[data-style="mandala"] .style-prev { color: #D5B782; }
+body.dark .style-card[data-style="lotus"] .style-prev { color: #E1A8BF; }
+.style-name { font-size: 15px; font-weight: 700; letter-spacing: -.01em; }
+.style-tick {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    display: grid;
+    place-items: center;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    color: var(--on-ink);
+    background: var(--ink);
+    opacity: 0;
+    transform: scale(.6);
+    transition: opacity .2s var(--ios), transform .35s var(--release);
+}
+.style-tick .ic { font-size: 13px; stroke-width: 2.8; }
+.style-card.active .style-tick { opacity: 1; transform: none; }

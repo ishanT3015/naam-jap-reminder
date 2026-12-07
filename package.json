@@ -1,0 +1,33 @@
+{
+  "name": "naam-jaap-app",
+  "version": "1.0.0",
+  "description": "Naam Jaap - Spiritual reminder app for daily practice",
+  "main": "app.js",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test:mala": "node scripts/test-mala.js",
+    "test:devotional": "node scripts/test-devotional.js",
+    "test:splash": "node scripts/test-splash.js",
+    "sync": "npx cap sync android",
+    "open": "npx cap open android",
+    "run": "npx cap run android"
+  },
+  "keywords": [
+    "meditation",
+    "spiritual",
+    "reminder",
+    "hindu",
+    "naam jaap"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@capacitor/android": "^8.0.2",
+    "@capacitor/cli": "^8.0.2",
+    "@capacitor/core": "^8.0.2",
+    "@capacitor/haptics": "^8.0.0",
+    "@capacitor/local-notifications": "^8.0.0",
+    "@capacitor/share": "^8.0.1"
+  }
+}

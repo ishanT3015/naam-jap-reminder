@@ -1,0 +1,12 @@
+{
+  "appId": "com.naamjaap.app",
+  "appName": "Naam Jap Reminder",
+  "webDir": "www",
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_icon",
+      "iconColor": "#FF6B35",
+      "sound": "beep.wav"
+    }
+  }
+}

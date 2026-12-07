@@ -1,0 +1,7052 @@
+/* Self-hosted fonts — bundled so the app renders correctly offline.
+   Subsets kept separate (unicode-range) so the browser only loads what a
+   given screen actually needs. latin-ext omitted: the UI has no such glyphs. */
+
+/* the Home header's name, "Naam Jap / Reminder" — Montserrat, the face on the
+   Play Store icon. Cut down to just those letters (4 KB each), so it's only
+   for the title. */
+@font-face {
+  font-family: 'Montserrat Title';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('fonts/montserrat-500-title.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Montserrat Title';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('fonts/montserrat-800-title.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Mukta';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/mukta-400-devanagari.woff2') format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09;
+}
+
+@font-face {
+  font-family: 'Mukta';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/mukta-400-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Mukta';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('fonts/mukta-500-devanagari.woff2') format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09;
+}
+
+@font-face {
+  font-family: 'Mukta';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('fonts/mukta-500-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Mukta';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('fonts/mukta-600-devanagari.woff2') format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09;
+}
+
+@font-face {
+  font-family: 'Mukta';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('fonts/mukta-600-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Mukta';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('fonts/mukta-700-devanagari.woff2') format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09;
+}
+
+@font-face {
+  font-family: 'Mukta';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('fonts/mukta-700-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Rozha One';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/rozha-one-400-devanagari.woff2') format('woff2');
+  unicode-range: U+0900-097F, U+1CD0-1CF9, U+200C-200D, U+20A8, U+20B9, U+20F0, U+25CC, U+A830-A839, U+A8E0-A8FF, U+11B00-11B09;
+}
+
+@font-face {
+  font-family: 'Rozha One';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('fonts/rozha-one-400-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* ============================================================
+   NAAM JAP
+   White ground, true black, one accent. iOS / Cash App discipline.
+   No gradients. No glow. No blur. Type and space do the work.
+   ============================================================ */
+
+/* ---------- TOKENS ---------- */
+:root {
+    /* iOS neutrals: white cards raised on a cool grey page, true black ink.
+       The warm cream before kept page, cards and black in one muddy band;
+       neutral greys leave the gold mala as the only colour on screen. */
+    --bg: #F2F2F7;
+    /* page */
+    --card: #FFFFFF;
+    /* cards, page-level buttons, the tab bar */
+    --bg-2: #E8E8ED;
+    /* fills inside cards, unselected segment */
+    --bg-3: #F2F2F7;
+    /* sheets — grey, so the white cards inside them read */
+
+    --ink: #000000;
+    --ink-2: #8A8A8E;
+    /* naam tiles: graphite, so a page of black type eases off */
+    --naam-ink: #4A4A4F;
+    --add-dash: rgba(0, 0, 0, .2);
+    /* Add your own: polished silver — glints and the sheen across its label */
+    --silver-1: #A9B2BF;
+    --silver-2: #5C6878;
+    --silver-glow: rgba(92, 106, 128, .5);
+    --silver-sheen: #A3AEBC;
+    /* secondary text */
+    --ink-3: #C7C7CC;
+    /* tertiary */
+
+    --line: #E5E5EA;
+    --line-2: #ECECF0;
+    /* tile borders */
+
+    --accent: #FF6B00;
+    /* saffron — used sparingly */
+    --green: #34C759;
+    /* iOS system green — switches' on state */
+    --red: #FF3B30;
+
+    /* Mala ring: polished gold. Deliberately not --accent: at 12px of stroke
+       the saffron read as a notification badge rather than something
+       devotional. The old gold → sienna → temple-red sweep went a dull
+       orange-brown; this alternates bright and deep gold so the arc catches
+       light along its length like a gold band. Tuned deeper for the cream page. */
+    /* rim: the deep, shadowed edges of the band */
+    --rim-1: #C08A22;
+    --rim-2: #9E6A10;
+    --rim-3: #B9851E;
+    --rim-4: #8E5B0B;
+    /* body: bright yellow gold — warm, never olive */
+    --body-1: #F6D166;
+    --body-2: #E8B53A;
+    --body-3: #D6A02C;
+    --body-4: #F3CB55;
+    --body-5: #DCA634;
+    /* ridge: the polished line down the middle where light gathers */
+    --ridge-1: #FFF7DA;
+    --ridge-2: #FDEAAA;
+    --ridge-3: #FFF3CD;
+    --ridge-4: #FADF8E;
+    --ridge-5: #FFF5D3;
+    /* the ring's family, for its ripple, the History dots and the empty states */
+    --mala-1: #DDA93A;
+    --mala-2: #B88220;
+    --mala-3: #946010;
+
+    --on-ink: #FFFFFF;
+    /* text on black */
+    --cta-glint: rgba(255, 255, 255, .22);
+
+    /* the raised thumb inside a segmented control */
+    --thumb: #FFFFFF;
+
+    --r-tile: 16px;
+    --r-sheet: 28px;
+    --r-pill: 999px;
+
+    /* iOS curves */
+    --ios: cubic-bezier(.32, .72, 0, 1);
+    --spring: cubic-bezier(.34, 1.4, .64, 1);
+    --out: cubic-bezier(.22, 1, .36, 1);
+    /* press physics: sink fast with no bounce, come back on a spring */
+    --press: cubic-bezier(.25, .8, .35, 1);
+    --release: cubic-bezier(.34, 1.5, .55, 1);
+
+    --font: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', system-ui, sans-serif;
+    --font-dev: 'Mukta', 'Nirmala UI', 'Noto Sans Devanagari', sans-serif;
+    /* display face for the naam only — high-contrast thick/thin strokes that
+       carry the same visual weight as the 800-weight UI type around it */
+    --font-naam: 'Rozha One', 'Mukta', 'Nirmala UI', serif;
+
+    --tab-h: 76px;   /* the floating tab bar: 64px tall, 12px off the bottom */
+    --safe-b: env(safe-area-inset-bottom, 0px);
+    --safe-t: env(safe-area-inset-top, 0px);
+}
+
+body.dark {
+    --bg: #000000;
+    --card: #1C1C1E;
+    --bg-2: #2C2C2E;
+    --bg-3: #1C1C1E;
+
+    --ink: #FFFFFF;
+    --ink-2: #8E8E93;
+    --naam-ink: #C7C7CC;
+    --add-dash: rgba(255, 255, 255, .24);
+    --silver-1: #E8ECF2;
+    --silver-2: #9BA6B5;
+    --silver-glow: rgba(226, 233, 244, .8);
+    --silver-sheen: #8E9AAB;
+    --ink-3: #48484A;
+
+    --line: #38383A;
+    --line-2: #2C2C2E;
+
+    --on-ink: #000000;
+    --cta-glint: rgba(0, 0, 0, .08);
+
+    --thumb: #636366;
+
+    --green: #30D158;
+
+    /* (sheets retune --card and --bg-2 below — see body.dark .settings-content) */
+
+    /* gold lifted for the dark ground, with a soft glow of its own */
+    --rim-1: #D09A2E;
+    --rim-2: #AE7718;
+    --rim-3: #C9952B;
+    --rim-4: #9A6610;
+    --body-1: #FFE38E;
+    --body-2: #F6C64E;
+    --body-3: #E2AE3A;
+    --body-4: #FFDB74;
+    --body-5: #EAB846;
+    --ridge-1: #FFFCEC;
+    --ridge-2: #FFF1C2;
+    --ridge-3: #FFF8E0;
+    --ridge-4: #FFE9A8;
+    --ridge-5: #FFFAE6;
+    --mala-1: #F2C65A;
+    --mala-2: #D9A441;
+    --mala-3: #B07A1E;
+}
+
+/* In dark mode a sheet's own fill (--bg-3) is the same colour as a card
+   (--card), so grouped cards vanished into it. Inside sheets only, lift the
+   cards, the fills inside them and the hairlines a step each. */
+body.dark .settings-content,
+body.dark .modal-content {
+    --card: #2C2C2E;
+    --bg-2: #3A3A3C;
+    --line: #48484A;
+}
+
+/* ---------- RESET ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body {
+    height: 100%;
+    overscroll-behavior: none;
+}
+
+body {
+    font-family: var(--font);
+    font-size: 16px;
+    background: var(--bg);
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow: hidden;
+    transition: background .35s var(--ios), color .35s var(--ios);
+}
+
+button,
+input,
+textarea {
+    font-family: inherit;
+    color: inherit;
+    border: none;
+    background: none;
+    outline: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+.hide {
+    display: none !important;
+}
+
+.sprite {
+    position: absolute;
+    width: 0;
+    height: 0;
+}
+
+.ic {
+    width: 1em;
+    height: 1em;
+    flex: none;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.9;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+/* NOTE: sprite symbols must carry fill/stroke as presentation attributes or
+   inline styles — CSS descendant selectors do not reach into a <use> shadow
+   tree, so a rule like `.ic .fill {}` silently never applies. */
+
+::-webkit-scrollbar {
+    width: 0;
+    height: 0;
+}
+
+/* ---------- BOOT ---------- */
+.loading {
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    transition: opacity .4s var(--ios), visibility .4s;
+}
+
+.loading.hide {
+    display: grid !important;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+@keyframes bootUp {
+    0% {
+        opacity: 0;
+        transform: translateY(7px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* ---- opening: the holo mala lands, the name rises, both fly to the header ----
+   splash.js places and moves these; the cover is its own layer (.open-veil) so
+   it can fade while the sticker and the name stay solid on their way up. */
+.open-veil {
+    position: absolute;
+    inset: 0;
+    background: var(--bg);
+}
+
+/* on a wallpaper the page colour is clear (the photo shows through the cards),
+   so the cover stays solid black until it fades to reveal Home */
+body.wallpaper .open-veil {
+    background: #000;
+}
+
+.open-mala {
+    position: absolute;
+    left: calc(50% - 75px);
+    top: 30%;
+    width: 150px;
+    transform-origin: 50% 50%;
+    opacity: 0;
+    will-change: transform, filter;
+}
+
+.open-name {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    opacity: 0;
+}
+
+/* the header's own wordmark, 1.75x: it flies down to header size */
+.open-name .wordmark {
+    margin: 0;
+}
+
+.open-name .wm-a {
+    display: inline-block;
+    font-size: clamp(36.75px, 10.85vw, 42px);
+    transform-origin: 50% 50%;
+}
+
+.open-name .wm-a b {
+    animation: none;   /* the header's foil sweep starts there, not here */
+}
+
+.open-rem {
+    padding-left: .42em;   /* balances the tracking after the last letter */
+    font-family: var(--font);
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: .42em;
+    text-transform: uppercase;
+    color: var(--ink-2);
+}
+
+
+/* ---------- SHELL ---------- */
+.app {
+    height: 100%;
+    opacity: 0;
+    transition: opacity .35s var(--ios);
+}
+
+.app.show {
+    opacity: 1;
+}
+
+.page {
+    display: none;
+    height: 100%;
+    overflow-y: auto;
+    overflow-x: hidden;
+    -webkit-overflow-scrolling: touch;
+}
+
+.page.active {
+    display: block;
+}
+
+.page:not(.active) * {
+    animation-play-state: paused !important;
+}
+
+/* On a tab switch the page's sections rise in one after another — a short
+   cascade, not a slide. app.js adds .enter and takes it off after 700ms so
+   it never competes with an element's own animation. */
+.page.enter .container>* {
+    animation: riseIn .46s var(--out) both;
+}
+
+.page.enter .container>:nth-child(2) { animation-delay: 35ms; }
+.page.enter .container>:nth-child(3) { animation-delay: 70ms; }
+.page.enter .container>:nth-child(4) { animation-delay: 105ms; }
+.page.enter .container>:nth-child(5) { animation-delay: 140ms; }
+.page.enter .container>:nth-child(6) { animation-delay: 175ms; }
+.page.enter .container>:nth-child(n+7) { animation-delay: 210ms; }
+
+@keyframes riseIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+}
+
+/* keyboard / d-pad users get a visible ring; touch never sees it. The
+   Android WebView treats some taps as focus-visible, which flashed an orange
+   ring on the naam you'd just picked — so the ring waits for html.kbd, set by
+   app.js on a navigation key and cleared by the next touch. */
+:focus-visible {
+    outline: none;
+}
+
+.kbd :focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 2px;
+}
+
+/* …except the mala: counting with a key (space / d-pad) left a hard orange
+   circle drawn inside the gold ring. Each count's own feedback is enough. */
+.mala-core:focus-visible {
+    outline: none;
+}
+
+.container {
+    max-width: 520px;
+    margin: 0 auto;
+    padding: calc(var(--safe-t) + 12px) 20px calc(var(--tab-h) + var(--safe-b) + 32px);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* ---------- NAV HEAD (iOS large title) ---------- */
+.nav-head {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px 0 2px;
+}
+
+.head-left {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    min-width: 0;
+}
+
+/* Home's header: the mala mark, then the brush name */
+#homePage .head-left {
+    flex-direction: row;
+    align-items: center;
+    gap: 9px;
+}
+
+/* The mark: an ink-and-wash rainbow mala, tilted toward the name, the sumeru
+   on top with its threads lifting to the right. Each bead is a different
+   colour round the ring, hand-inked, with its watercolour bleeding a touch past
+   the line. The hand-drawn wobble and mottling are baked into the shapes in
+   index.html: a live SVG filter cost ~4× the drawing time (phones draw SVG
+   filters on the CPU), so none run here. Its own layer, so nothing nearby
+   makes it redraw. Same ink in light and dark — the paint carries it. */
+.brand-mala {
+    flex: none;
+    width: clamp(38px, 11.7vw, 44px);
+    height: auto;
+    aspect-ratio: 65 / 69;
+    /* the threads take the top of the box, so the ring itself sits low: lift
+       it until the ring's middle lines up with the middle of the name */
+    transform: translateY(-5px);
+    will-change: transform;
+}
+
+/* the wash: paint that escaped the ink line */
+.brand-mala .bm-wash {
+    opacity: .7;
+}
+
+.brand-mala .bm-wash-threads {
+    fill: none;
+    stroke: url(#bm-tg);
+    stroke-width: .9;
+}
+
+.brand-mala .bm-threads {
+    fill: none;
+    stroke: #1a1f3a;
+    stroke-width: .3;
+    stroke-linecap: round;
+}
+
+.brand-mala .bm-band {
+    fill: #e0452a;
+    stroke: #1a1f3a;
+    stroke-width: .35;
+}
+
+.brand-mala .bm-ink {
+    fill: none;
+    stroke: #1a1f3a;
+    stroke-width: .42;
+}
+
+.brand-mala .bm-hatch {
+    fill: none;
+    stroke: #1a1f3a;
+    stroke-width: .22;
+    stroke-linecap: round;
+    opacity: .8;
+}
+
+.head-right {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex: none;
+}
+
+/* Home's moon and gear, and Counter's style and reset, sit in circles. In
+   light, white glass: white at the top fading half clear toward the bottom, a
+   hairline edge and a lit top rim, with no drop shadow, so they read as
+   buttons without becoming two white stickers. In dark, a faint tint of the
+   ink colour; on a wallpaper, frosted glass. The circle's edge lines up with
+   the card's right edge below. */
+:is(#homePage .head-right, #counterPage .counter-head-actions) :is(.theme-btn, .head-btn) {
+    background: linear-gradient(180deg, #fff, rgba(255, 255, 255, .55));
+    box-shadow: inset 0 0 0 .5px rgba(0, 0, 0, .08), inset 0 1px 0 #fff;
+}
+
+:is(#homePage .head-right, #counterPage .counter-head-actions) :is(.theme-btn, .head-btn):active {
+    background: color-mix(in srgb, var(--ink) 8%, transparent);
+}
+
+body.dark :is(#homePage .head-right, #counterPage .counter-head-actions) :is(.theme-btn, .head-btn) {
+    background: color-mix(in srgb, var(--ink) 7%, transparent);
+    box-shadow: inset 0 0 0 .5px color-mix(in srgb, var(--ink) 12%, transparent);
+}
+
+body.dark :is(#homePage .head-right, #counterPage .counter-head-actions) :is(.theme-btn, .head-btn):active {
+    background: color-mix(in srgb, var(--ink) 14%, transparent);
+}
+
+body.wallpaper :is(#homePage .head-right, #counterPage .counter-head-actions) :is(.theme-btn, .head-btn) {
+    background: rgba(16, 16, 20, .30);
+    box-shadow: inset 0 0 0 .5px rgba(255, 255, 255, .16);
+    -webkit-backdrop-filter: blur(22px) saturate(1.3);
+    backdrop-filter: blur(22px) saturate(1.3);
+}
+
+body.wallpaper :is(#homePage .head-right, #counterPage .counter-head-actions) :is(.theme-btn, .head-btn):active {
+    background: rgba(16, 16, 20, .48);
+}
+
+body.wallpaper.battery-saver :is(#homePage .head-right, #counterPage .counter-head-actions) :is(.theme-btn, .head-btn) {
+    background: rgba(16, 16, 20, .55);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+}
+
+/* ---------- SUN ⇄ MOON ---------- */
+.theme-btn {
+    width: 38px;
+    height: 38px;
+    flex: none;
+    display: grid;
+    place-items: center;
+    background: transparent;
+    border-radius: var(--r-pill);
+    transition: transform .2s var(--spring), background .25s var(--ios);
+}
+
+.theme-btn {
+    --ps: .86;
+}
+
+/* Line icons in the ink colour: a moon in light (tap for night), a sun in dark
+   (tap for day). The one leaving turns and shrinks away as the other arrives. */
+.theme-ic {
+    width: 20px;
+    height: 20px;
+    overflow: visible;
+    fill: none;
+    stroke: var(--ink);
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.theme-ic .ti-moon,
+.theme-ic .ti-sun {
+    transform-origin: 12px 12px;
+    transition: transform .5s var(--spring), opacity .3s var(--ios);
+}
+
+.theme-ic .ti-sun {
+    opacity: 0;
+    transform: rotate(-90deg) scale(.4);
+}
+
+body.dark .theme-ic .ti-moon {
+    opacity: 0;
+    transform: rotate(90deg) scale(.4);
+}
+
+body.dark .theme-ic .ti-sun {
+    opacity: 1;
+    transform: none;
+}
+
+.big-title {
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: -.038em;
+    line-height: 1.08;
+}
+
+/* logotype: "Naam Jap" in the app's own type, two weights — "Naam" bold in
+   ink, "Jap" regular in grey, like Home's "Choose naam" — so the header
+   speaks the same plain language as the rest of the screen and the big naam
+   below stays the hero. Now and then a band of the mala's rainbow slides
+   through "Naam" like foil catching the light (1.6s in a 5s loop, then still,
+   so between sweeps nothing is redrawn); off in battery saver and reduced
+   motion, and a WebView that can't clip to text just shows plain ink. */
+.wordmark {
+    display: flex;
+    align-items: center;
+    font-family: var(--font);
+    line-height: 1;
+    color: var(--ink);
+}
+
+.wm-a {
+    font-size: clamp(21px, 6.2vw, 24px);    /* never crowds the buttons, even on narrow phones */
+    font-weight: 400;
+    letter-spacing: -.025em;
+    white-space: nowrap;
+}
+
+.wm-a b {
+    --foil-ink: var(--ink);
+    font-weight: 700;
+    background-image: linear-gradient(105deg,
+            var(--foil-ink) 0%, var(--foil-ink) 33%,
+            hsl(335, 62%, 46%) 39%, hsl(30, 70%, 46%) 43%, hsl(140, 52%, 38%) 47.5%,
+            hsl(200, 62%, 44%) 52%, hsl(255, 55%, 52%) 56.5%, hsl(300, 50%, 46%) 61%,
+            var(--foil-ink) 67%, var(--foil-ink) 100%);
+    background-size: 300% 100%;
+    background-position: 100% 0;
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: wmFoil 5s ease-in-out 1.2s infinite;
+}
+
+body.dark .wm-a b {
+    background-image: linear-gradient(105deg,
+            var(--foil-ink) 0%, var(--foil-ink) 33%,
+            hsl(335, 80%, 74%) 39%, hsl(35, 90%, 70%) 43%, hsl(140, 60%, 68%) 47.5%,
+            hsl(200, 85%, 72%) 52%, hsl(255, 85%, 80%) 56.5%, hsl(300, 70%, 78%) 61%,
+            var(--foil-ink) 67%, var(--foil-ink) 100%);
+}
+
+.wm-a span {
+    color: var(--ink-2);
+}
+
+@keyframes wmFoil {
+    0% {
+        background-position: 100% 0;
+    }
+
+    32%,
+    100% {
+        background-position: 0% 0;
+    }
+}
+
+body.battery-saver .wm-a b {
+    animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wm-a b {
+        animation: none;
+    }
+}
+
+.head-btn {
+    width: 38px;
+    height: 38px;
+    flex: none;
+    display: grid;
+    place-items: center;
+    font-size: 20px;
+    color: var(--ink);
+    background: transparent;
+    border-radius: var(--r-pill);
+    transition: transform .18s var(--spring), background .2s;
+}
+
+/* Elsewhere just the line icons, no circle behind them; the full 38px stays
+   tappable, and a faint circle shows only while a finger is on it. Home's moon
+   and gear get their own faint circles (see .head-right above). */
+.theme-btn:active,
+.head-btn:active {
+    background: var(--card);
+}
+
+.head-btn {
+    --ps: .86;
+}
+
+/* the gear turns half a revolution as Settings opens, and back as it closes */
+#settingsBtn .ic {
+    transition: transform .7s var(--spring);
+}
+
+#settingsBtn.turned .ic {
+    transform: rotate(180deg);
+}
+
+/* ---------- HERO ---------- */
+/* naam on a card so it has weight instead of floating on white */
+.hero-card {
+    position: relative;
+    /* the naam's size is capped in cqw of this card */
+    container-type: inline-size;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* no uniform gap — spacing is set per element so the card reads as two
+       groups (mark+naam, then meta) instead of four evenly-spaced rows */
+    gap: 0;
+    /* A fixed height, so swapping naams or pressing Start doesn't shove the
+       page around — but sized to the phone: app.js fitHomeHero() shrinks it
+       (never below what the running countdown needs) until "+ Add your own"
+       sits just above the tab bar, so Home fits one screen without scrolling. */
+    min-height: var(--hero-h, 214px);
+    padding: 24px 22px 24px;
+    text-align: center;
+    /* a gentle arch, not a dome — keeps the niche reference without the
+       monument. No border: the warm fill alone is enough separation. */
+    border-radius: 74px 74px 26px 26px;
+    border: none;
+    background-color: var(--card);
+    /* fine paper grain so the fill has tooth instead of reading as flat beige */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.05'/%3E%3C/svg%3E");
+    transition: background-color .45s var(--ios), border-color .45s var(--ios);
+}
+
+/* inner hairline echoing the arch — the printed-plaque detail */
+/* the inner hairline frame is gone — two nested outlines read as fussy,
+   and the fill alone does the job */
+
+/* live: no colour wash — a real progress track appears instead. The naam
+   rises a little to clear the countdown and track at the foot, so a card
+   cut short on a small phone (fitHomeHero) never runs them together. */
+.hero-card.live {
+    border-color: var(--line);
+    padding-top: 12px;
+    padding-bottom: 56px;
+}
+
+.hero-card {
+    transition: background-color .45s var(--ios), border-color .45s var(--ios),
+        padding .5s var(--out);
+}
+
+/* A phone too short for Home even with the naam card at its floor: the rest
+   tightens a step too, so "+ Add your own" still clears the tab bar
+   (fitHomeHero sets .tight). Tall phones never see this. */
+#homePage.tight .container {
+    gap: 10px;
+}
+
+#homePage.tight .remind-tile {
+    min-height: 96px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#homePage.tight .naam-btn {
+    height: 48px;
+}
+
+/* the naam a size down, and the countdown tucked a little closer */
+#homePage.tight .hero-naam {
+    font-size: min(calc(54px * var(--naam-fit, 1)), calc(var(--naam-cap, 100) * 1cqw));
+}
+
+#homePage.tight .hero-card.live {
+    padding-top: 10px;
+    padding-bottom: 50px;
+}
+
+#homePage.tight .naam-add {
+    height: 48px;
+}
+
+.hero-card.live .om {
+    color: var(--mala-2);
+}
+
+/* fills toward the next reminder */
+/* Absolute, in the card's bottom slot. left/margin rather than translateX
+   because the transform channel is already carrying the scaleX reveal. */
+.hero-progress {
+    position: absolute;
+    left: 50%;
+    margin-left: -66px;
+    bottom: 16px;
+    z-index: 1;
+    width: 132px;
+    height: 3px;
+    overflow: hidden;
+    border-radius: var(--r-pill);
+    background: var(--line);
+    opacity: 0;
+    transform: scaleX(.5);
+    transition: opacity .4s var(--ios), transform .5s var(--out);
+}
+
+.hero-card.live .hero-progress {
+    opacity: 1;
+    transform: scaleX(1);
+}
+
+.hero-card {
+    --ps: .985;
+}
+
+/* The fill is full width and slides in from the left (app.js sets the
+   translate) — growing its width instead re-laid-out the page on every
+   frame of every second, for as long as reminders ran. */
+.hero-progress i {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: var(--r-pill);
+    background: var(--mala-2);
+    transform: translateX(-100%);
+    transition: transform 1s linear;
+    will-change: transform;
+}
+
+/* the moment Start is pressed */
+.hero-card.ignite {
+    animation: ignite .85s var(--out);
+}
+
+@keyframes ignite {
+    0% {
+        transform: scale(1);
+    }
+
+    22% {
+        transform: scale(1.035);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+.hero-card.ignite .om {
+    animation: igniteOm .85s var(--out);
+}
+
+@keyframes igniteOm {
+    0% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    30% {
+        transform: scale(1.5);
+        opacity: 1;
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* a ring that leaves the card outward */
+.hero-card.ignite::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border: 2px solid var(--mala-2);
+    border-radius: inherit;
+    pointer-events: none;
+    animation: igniteRing .85s var(--out) forwards;
+}
+
+@keyframes igniteRing {
+    0% {
+        opacity: .55;
+        transform: scale(1);
+    }
+
+    100% {
+        opacity: 0;
+        transform: scale(1.06);
+    }
+}
+
+/* While reminders run, a diya's warmth breathes behind the naam — slow and
+   faint enough to feel alive without pulling the eye. Sized to stay inside
+   the card. Off in battery saver (and reduced motion stills it globally). */
+.hero-card {
+    isolation: isolate;
+}
+
+.hero-card::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    z-index: -1;
+    width: 230px;
+    height: 196px;
+    margin: -98px 0 0 -115px;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, rgba(226, 174, 58, .22), rgba(226, 174, 58, 0));
+    opacity: 0;
+    transform: scale(.8);
+    transition: opacity .9s var(--ios), transform 1.2s var(--out);
+    pointer-events: none;
+}
+
+.hero-card.live::before {
+    opacity: 1;
+    transform: scale(1);
+    animation: aura 5.5s ease-in-out 1.2s infinite;
+}
+
+@keyframes aura {
+
+    0%,
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: .5;
+        transform: scale(.86);
+    }
+}
+
+body.battery-saver .hero-card.live::before {
+    animation: none;
+}
+
+.om {
+    font-family: var(--font-dev);
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 1;
+    color: var(--ink-3);
+}
+
+.hero-naam {
+    position: relative;
+    z-index: 1;
+    font-family: var(--font-naam);
+    font-size: calc(64px * var(--naam-fit, 1));
+    /* capped to the card's width (app.js fitNaamSize) so a long naam stays on
+       one line; a WebView without cqw keeps the line above */
+    font-size: min(calc(64px * var(--naam-fit, 1)), calc(var(--naam-cap, 100) * 1cqw));
+    font-weight: 400;
+    line-height: 1.16;
+    letter-spacing: 0;
+    color: var(--ink);
+    /* No font-size transition. It drew a newly picked naam at the previous
+       naam's size for its first frames — राधा वल्लभ श्री हरिवंश at 64px is a
+       tall stack of words that then shrank, which read as a different naam
+       flashing past. The size snaps; the change is shown by .swap instead. */
+    word-break: break-word;
+    /* if it ever does wrap, even lines rather than 3 words + 1 */
+    text-wrap: balance;
+}
+
+/* measures a naam's natural width at 100px for the cap above */
+.naam-probe {
+    position: absolute;
+    top: 0;
+    left: -9999px;
+    font-family: var(--font-naam);
+    font-size: 100px;
+    font-weight: 400;
+    white-space: nowrap;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+/* a picked naam settles in: fades up from just below */
+.hero-naam.swap {
+    animation: naamSwap .45s var(--out);
+}
+
+/* countdown, bottom slot, only while live */
+.hero-count {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 31px;
+    z-index: 1;
+    text-align: center;
+    font-family: var(--font-dev);
+    font-size: 12.5px;
+    font-weight: 500;
+    color: var(--ink);
+    opacity: 0;
+    transition: opacity .3s var(--ios);
+}
+
+.hero-card.live .hero-count {
+    opacity: .55;
+}
+
+/* ---------- CTA (the black pill) ---------- */
+.cta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    width: 100%;
+    height: 54px;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: -.01em;
+    color: var(--on-ink);
+    background: var(--ink);
+    border-radius: var(--r-pill);
+    transition: transform .18s var(--spring), opacity .2s;
+}
+
+.cta .ic {
+    font-size: 19px;
+}
+
+/* solid play / stop glyphs carry more ink than outline icons — size down */
+#actionBtn .ic {
+    font-size: 18px;
+    margin-left: -4px;
+}
+
+.cta {
+    --ps: .965;
+}
+
+/* press feedback: a wave crosses the button as it fires */
+.cta {
+    position: relative;
+    overflow: hidden;
+}
+
+.cta.fired::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(100deg, transparent 20%, rgba(255, 255, 255, .32) 50%, transparent 80%);
+    transform: translateX(-100%);
+    animation: ctaWave .7s var(--out);
+}
+
+@keyframes ctaWave {
+    to {
+        transform: translateX(100%);
+    }
+}
+
+/* Idle Start: a soft glint crosses the pill every few seconds, so the one
+   thing to tap feels alive without a gloss or shadow on it. Transform only
+   (compositor), off while running, waiting, in battery saver and for
+   reduced motion. ::before, because the tap wave and the busy sheen use
+   ::after. */
+#actionBtn::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 45%;
+    background: linear-gradient(100deg, transparent, var(--cta-glint), transparent);
+    transform: translateX(-110%);
+    animation: ctaGlint 2.4s cubic-bezier(.45, 0, .25, 1) .6s infinite;
+    will-change: transform;   /* slides on the GPU — never repaints the button */
+    pointer-events: none;
+}
+
+#actionBtn.stop::before,
+#actionBtn.busy::before,
+#actionBtn.fired::before,
+body.battery-saver #actionBtn::before {
+    display: none;
+}
+
+@keyframes ctaGlint {
+    0%, 38% {
+        transform: translateX(-110%);
+    }
+
+    100% {
+        transform: translateX(330%);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #actionBtn::before {
+        display: none;
+    }
+}
+
+/* Stop: a soft grey pill, flat — the same quiet fill as "+ Add your own naam".
+   As a white card it looked like part of the page rather than a button. */
+.cta.stop {
+    color: var(--ink);
+    background: var(--bg-2);
+}
+
+.cta.secondary {
+    color: var(--ink);
+    background: var(--card);
+}
+
+.cta.secondary.danger {
+    color: var(--red);
+}
+
+.ghost-cta {
+    color: var(--ink);
+    background: var(--card);
+}
+
+/* ---------- SECTIONS ---------- */
+.sect {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.sect-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.sect-head h2 {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -.02em;
+}
+
+/* Home's "Choose naam": a weight lighter and a size down, with "Choose" faded
+   back so the eye lands on "naam" */
+.sect-head h2.naam-head {
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: -.01em;
+}
+
+.naam-head span {
+    color: var(--ink-2);
+}
+
+.sect-side {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--ink-2);
+}
+
+/* tapping the naam card points here: the whole section (heading, tiles and
+   the gliding pill together) hops once — app.js scrollToNaamPicker */
+#naamSect.nudge {
+    animation: naamNudge .6s var(--spring);
+}
+
+@keyframes naamNudge {
+    0%,
+    100% {
+        transform: none;
+    }
+
+    35% {
+        transform: translateY(-7px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #naamSect.nudge {
+        animation: none;
+    }
+}
+
+/* ---------- NAAM GRID (the $1 / $10 / $20 pattern) ---------- */
+.naam-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+}
+
+/* Filled chips, no outlines — seven bordered boxes was too much noise.
+   ONE type size across every tile; long naams wrap rather than shrink,
+   because mixed sizes in a grid is what reads as amateur. */
+.naam-btn {
+    height: 58px;
+    display: grid;
+    place-items: center;
+    padding: 6px 8px;
+    /* tiles stay on the UI sans — the display face's hairline joins break up
+       at 17px */
+    font-family: var(--font-dev);
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.25;
+    text-align: center;
+    color: var(--naam-ink);
+    background: var(--card);
+    border: none;
+    border-radius: 14px;
+    transition: background .22s var(--ios), color .22s var(--ios), transform .18s var(--spring);
+}
+
+.naam-btn {
+    --ps: .965;
+}
+
+/* selected reads as a solid mark, matching the CTA */
+.naam-btn.active {
+    color: var(--on-ink);
+    background: var(--ink);
+}
+
+/* longest naam gets two cells, the + takes the third; once there's a naam of
+   their own, it takes the full row and their naam sits beside the + below */
+.naam-btn[data-naam="राधा वल्लभ श्री हरिवंश"] {
+    grid-column: span 2;
+}
+
+.naam-grid.has-custom .naam-btn[data-naam="राधा वल्लभ श्री हरिवंश"] {
+    grid-column: 1 / -1;
+}
+
+.naam-grid.has-custom .naam-btn.custom {
+    grid-column: span 2;
+}
+
+/* a user's own naam — outlined instead of filled, no layout shift */
+.naam-btn.custom {
+    background: transparent;
+    box-shadow: inset 0 0 0 1.5px var(--line);
+}
+
+.naam-btn.custom.active {
+    background: var(--ink);
+    box-shadow: none;
+}
+
+/* Gliding pill (app.js initNaamThumb): three layers — the tiles' faces
+   (::before, z -2), the black pill (z -1), the tiles' text on top — so the
+   pill passes over every face and under every word. The buttons themselves
+   go clear. */
+.naam-grid.has-thumb {
+    position: relative;
+    isolation: isolate;
+}
+
+.naam-grid.has-thumb .naam-btn {
+    position: relative;
+}
+
+.naam-grid.has-thumb .naam-btn,
+.naam-grid.has-thumb .naam-btn.active,
+.naam-grid.has-thumb .naam-btn.custom,
+.naam-grid.has-thumb .naam-btn.pressed {
+    background: transparent;
+    box-shadow: none;
+}
+
+.naam-grid.has-thumb .naam-btn::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    border-radius: inherit;
+    background: var(--card);
+    box-shadow: var(--paper-hi), var(--paper-shadow);
+    transition: opacity .3s var(--ios), background-color .25s var(--ios);
+}
+
+.naam-grid.has-thumb .naam-btn.custom::before {
+    background: transparent;
+    box-shadow: inset 0 0 0 1.5px var(--line);
+}
+
+.naam-grid.has-thumb .naam-btn.pressed:not(.active)::before {
+    background-color: var(--bg-2);
+}
+
+/* the picked tile's face clears so the arriving pill shows through, even
+   while the tile is still springing back from the tap */
+.naam-grid.has-thumb .naam-btn.active::before {
+    opacity: 0;
+}
+
+.naam-thumb {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+    border-radius: 14px;
+    background: var(--ink);
+    pointer-events: none;
+    transition: transform .46s cubic-bezier(.3, 1.25, .5, 1), width .38s var(--ios),
+        height .38s var(--ios), scale .38s cubic-bezier(.2, 1.08, .4, 1), opacity .2s;
+}
+
+/* the tapped tile is still pressed when it becomes the pick, so this must
+   keep the glide in its list — scale alone here made the pill jump, not slide */
+.naam-thumb.sunk {
+    scale: .965;
+    transition: transform .46s cubic-bezier(.3, 1.25, .5, 1), width .38s var(--ios),
+        height .38s var(--ios), scale .1s var(--press), opacity .2s;
+}
+
+/* "+": the last cell of the naam grid — an empty dashed slot, the same size
+   as a tile, waiting for a naam of their own */
+.naam-add {
+    height: 58px;
+    display: grid;
+    place-items: center;
+    color: var(--naam-ink);
+    background: transparent;
+    border: 1.5px dashed var(--add-dash);
+    border-radius: 14px;
+    transition: background-color .2s var(--ios);
+    --ps: .965;
+}
+
+.naam-add.pressed {
+    background-color: var(--bg-2);
+}
+
+.naam-add .ic {
+    font-size: 20px;
+    stroke-width: 2.2;
+}
+
+/* ---------- SEGMENTED ---------- */
+/* iOS segmented control: one grey track, a white thumb for the selection */
+.seg {
+    display: flex;
+    gap: 4px;
+}
+
+.seg {
+    padding: 4px;
+    background: var(--bg-2);
+    border-radius: var(--r-pill);
+}
+
+.seg-btn {
+    flex: 1;
+    min-width: fit-content;
+    height: 38px;
+    padding: 0 10px;
+    display: grid;
+    place-items: center;
+    font-size: 13.5px;
+    font-weight: 600;
+    letter-spacing: -.01em;
+    white-space: nowrap;
+    color: var(--ink-2);
+    background: transparent;
+    border-radius: var(--r-pill);
+    /* only what changes; "all" set every segmented button in the app
+       animating every property at once whenever the theme flipped */
+    transition: color .22s var(--ios), background-color .22s var(--ios), box-shadow .22s var(--ios), scale .22s var(--ios);
+}
+
+.seg-btn {
+    --ps: .93;
+}
+
+.seg-btn.active {
+    color: var(--ink);
+    background: var(--thumb);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .14), 0 0 0 .5px rgba(0, 0, 0, .04);
+}
+
+body.dark .seg-btn.active {
+    box-shadow: none;
+}
+
+/* compact segmented control that sits on a section heading's baseline row */
+.seg-mini {
+    flex: none;
+}
+
+.seg.seg-mini {
+    padding: 3px;
+}
+
+.seg-mini .seg-btn {
+    flex: none;
+    height: 28px;
+    padding: 0 12px;
+    font-size: 12.5px;
+}
+
+.custom-input {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px;
+    background: var(--bg-2);
+    border-radius: var(--r-tile);
+}
+
+/* − 45 minutes + */
+.stepper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.step-btn {
+    width: 44px;
+    height: 44px;
+    flex: none;
+    display: grid;
+    place-items: center;
+    font-size: 20px;
+    color: var(--ink);
+    background: var(--card);
+    border-radius: 50%;
+    transition: transform .16s var(--spring), opacity .2s;
+}
+
+.step-btn .ic {
+    stroke-width: 2.4;
+}
+
+.step-btn {
+    --ps: .86;
+}
+
+.step-btn:disabled {
+    opacity: .3;
+    pointer-events: none;
+}
+
+.step-val {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1px;
+    min-width: 0;
+}
+
+.custom-input input {
+    width: 100%;
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -.035em;
+    text-align: center;
+    font-variant-numeric: tabular-nums;
+    color: var(--ink);
+    background: none;
+    border: none;
+    /* strip the native spinner — we have our own stepper */
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+
+.custom-input input::-webkit-outer-spin-button,
+.custom-input input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.step-unit {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--ink-2);
+}
+
+.custom-hint {
+    font-size: 12.5px;
+    line-height: 1.4;
+    text-align: center;
+    color: var(--ink-2);
+}
+
+.custom-apply {
+    height: 46px;
+    font-size: 15px;
+}
+
+/* nothing to apply — the typed value already matches what's saved */
+.custom-apply.applied {
+    color: var(--ink-2);
+    background: var(--card);
+    pointer-events: none;
+}
+
+.custom-apply.done {
+    animation: applyPop .45s var(--spring);
+}
+
+@keyframes applyPop {
+    0% {
+        transform: scale(1);
+    }
+
+    35% {
+        transform: scale(1.03);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* ---------- STATS ---------- */
+.stat-row {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+}
+
+/* today's numbers, folded into the hero — one block instead of two */
+/* seven days, shaded by how much you actually japped */
+.week-strip {
+    display: flex;
+    gap: 6px;
+}
+
+/* ---------- INSIGHTS SHEET ---------- */
+.insight-hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    padding: 14px 0 18px;
+}
+
+.insight-big {
+    font-size: 56px;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -.045em;
+    font-variant-numeric: tabular-nums;
+    color: var(--mala-2);
+}
+
+.insight-cap {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--ink-2);
+}
+
+.row-value {
+    flex: none;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: -.015em;
+    font-variant-numeric: tabular-nums;
+    color: var(--ink);
+}
+
+.row-value.dev {
+    font-family: var(--font-dev);
+    font-weight: 600;
+}
+
+/* ---------- COUNTER ---------- */
+.counter-naam-wrap {
+    position: relative;
+    z-index: 20;
+    display: flex;
+    justify-content: center;
+}
+
+/* The naam is one glass pill (the same glass as the header circles), so even
+   a long naam reads as a single tidy control under the header. */
+.chip-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 46px;
+    max-width: 100%;
+    padding: 7px 16px 7px 20px;
+    font-family: var(--font-naam);
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: var(--ink);
+    background: linear-gradient(180deg, #fff, rgba(255, 255, 255, .55));
+    box-shadow: inset 0 0 0 .5px rgba(0, 0, 0, .08), inset 0 1px 0 #fff;
+    border-radius: 24px;
+    transition: transform .18s var(--spring), background .2s;
+}
+
+body.dark .chip-btn {
+    background: color-mix(in srgb, var(--ink) 7%, transparent);
+    box-shadow: inset 0 0 0 .5px color-mix(in srgb, var(--ink) 12%, transparent);
+}
+
+body.wallpaper .chip-btn {
+    background: rgba(16, 16, 20, .30);
+    box-shadow: inset 0 0 0 .5px rgba(255, 255, 255, .16);
+    -webkit-backdrop-filter: blur(22px) saturate(1.3);
+    backdrop-filter: blur(22px) saturate(1.3);
+}
+
+body.wallpaper.battery-saver .chip-btn {
+    background: rgba(16, 16, 20, .55);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+}
+
+.chip-btn .ic {
+    flex: none;
+    font-size: 13px;
+    color: var(--ink-2);
+    transition: rotate .4s var(--spring);
+}
+
+/* the arrow flips up while the naam list is open */
+.chip-btn.open .ic {
+    rotate: 180deg;
+}
+
+.chip-btn {
+    --ps: .95;
+}
+
+.chip-btn:active {
+    background: color-mix(in srgb, var(--ink) 8%, transparent);
+}
+
+body.wallpaper .chip-btn:active {
+    background: rgba(16, 16, 20, .48);
+}
+
+.counter-dropdown {
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 30;
+    width: min(300px, 88vw);
+    display: flex;
+    flex-direction: column;
+    padding: 6px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    box-shadow: 0 18px 44px -14px rgba(0, 0, 0, .22);
+    animation: ddIn .26s var(--out);
+}
+
+@keyframes ddIn {
+    from {
+        opacity: 0;
+        transform: translateX(-50%) translateY(-8px) scale(.97);
+    }
+}
+
+.dd-item {
+    padding: 13px;
+    font-family: var(--font-dev);
+    font-size: 17px;
+    font-weight: 500;
+    text-align: center;
+    color: var(--ink);
+    border-radius: 14px;
+    transition: background .18s;
+}
+
+.dd-item.active {
+    background: var(--bg-2);
+    font-weight: 700;
+}
+
+.dd-add {
+    font-family: var(--font);
+    font-size: 14px;
+    color: var(--ink-2);
+    border-top: 1px solid var(--line);
+    border-radius: 0;
+    margin-top: 4px;
+}
+
+/* Counter fills the viewport: the mala absorbs the free space and centres in
+   it, the stats sit at the bottom. Everything used to stack from the top, which
+   floated the ring high and left a dead zone under the stats. */
+#counterPage .container {
+    min-height: 100%;
+}
+
+.counter-area {
+    position: relative;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+}
+
+.count-display {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+}
+
+.counter-number {
+    /* bigger now that no disc competes with it — the number is the subject */
+    font-size: clamp(58px, 19vw, 78px);
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -.055em;
+    font-variant-numeric: tabular-nums;
+    color: var(--ink);
+}
+
+.counter-sub {
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: .02em;
+    color: var(--ink-3);
+    font-variant-numeric: tabular-nums;
+}
+
+/* ---------- THE MALA ---------- */
+.mala {
+    position: relative;
+    width: min(88vw, 356px);   /* the beads are the subject — give them room */
+    aspect-ratio: 1;
+    display: grid;
+    place-items: center;
+}
+
+.mala-svg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+/* one smooth arc instead of 108 dots — at this radius the dots read as
+   speckle, not beads */
+/* gradient stops live in CSS so dark mode can retune them — hardcoded
+   stop-color attributes in the markup could not follow the theme */
+/* the three layers' tones — stops live in CSS so dark mode can retune them */
+.gr-1 { stop-color: var(--rim-1); }
+.gr-2 { stop-color: var(--rim-2); }
+.gr-3 { stop-color: var(--rim-3); }
+.gr-4 { stop-color: var(--rim-4); }
+
+.gb-1 { stop-color: var(--body-1); }
+.gb-2 { stop-color: var(--body-2); }
+.gb-3 { stop-color: var(--body-3); }
+.gb-4 { stop-color: var(--body-4); }
+.gb-5 { stop-color: var(--body-5); }
+
+.gh-1 { stop-color: var(--ridge-1); }
+.gh-2 { stop-color: var(--ridge-2); }
+.gh-3 { stop-color: var(--ridge-3); }
+.gh-4 { stop-color: var(--ridge-4); }
+.gh-5 { stop-color: var(--ridge-5); }
+
+.mala-track {
+    fill: none;
+    stroke: var(--line);
+    /* matched to the arc — two rings of equal weight read as one object, the way
+       an activity ring does. A hairline track under a heavier arc looked like
+       scaffolding someone forgot to remove. */
+    stroke-width: 12;
+}
+
+/* shared by the three gold strokes: same circle, same dash, so they move as one */
+.mala-layer {
+    fill: none;
+    /* the round cap IS the head bead — nothing stuck on the tip */
+    stroke-linecap: round;
+    /* 2πr, r=116 — app.js depends on this */
+    stroke-dasharray: 728.85;
+    stroke-dashoffset: 728.85;
+    transform: rotate(-90deg);
+    transform-origin: 130px 130px;
+    transition: stroke-dashoffset .45s var(--out);
+}
+
+/* rim — the full width, in the deep tones; what's left showing at the edges
+   is the band's shadow */
+.mala-arc {
+    stroke: url(#goldRim);
+    stroke-width: 12;
+}
+
+/* body — bright gold, inset from both edges */
+.mala-body {
+    stroke: url(#goldBody);
+    stroke-width: 8.5;
+}
+
+/* ridge — a fine polished line down the centre */
+.mala-ridge {
+    stroke: url(#goldRidge);
+    stroke-width: 2.6;
+    stroke-opacity: .9;
+}
+
+/*
+ * Removed: .mala-guru and .mala-head. A static black dot at 12 o'clock plus a
+ * white-outlined orange bead on the arc tip read as two things stuck onto the
+ * ring rather than part of it. The arc's own round cap marks where you are.
+ * app.js already guards for both elements being absent.
+ */
+
+/* mala completed — the whole ring flares once */
+/* the three gold layers swell together, keeping their proportions */
+.mala-svg.wave .mala-arc {
+    animation: rimFlare .9s var(--out);
+}
+
+.mala-svg.wave .mala-body {
+    animation: bodyFlare .9s var(--out);
+}
+
+.mala-svg.wave .mala-ridge {
+    animation: ridgeFlare .9s var(--out);
+}
+
+@keyframes rimFlare {
+    35% {
+        stroke-width: 19;
+    }
+}
+
+@keyframes bodyFlare {
+    35% {
+        stroke-width: 13.5;
+    }
+}
+
+@keyframes ridgeFlare {
+    35% {
+        stroke-width: 4.2;
+    }
+}
+
+.mala-core {
+    position: relative;
+    z-index: 2;
+    /* wider than the old disc: with no fill there's nothing to collide with, so
+       the tap target can reach almost to the ring */
+    width: 72%;
+    aspect-ratio: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    /* No fill, no dome. The grey disc inside the ring was the heaviest thing on
+       the screen and read as a button borrowed from another app. With it gone
+       the number floats in the ring and the tap target can grow wider. */
+    background: none;
+    border-radius: 50%;
+    user-select: none;
+    transition: transform .16s var(--out);
+}
+
+.mala-core:active {
+    transform: scale(.96);
+}
+
+.mala-core.pop {
+    animation: corePop .38s var(--spring);
+}
+
+@keyframes corePop {
+    0% {
+        transform: scale(1);
+    }
+
+    28% {
+        transform: scale(.955);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* expanding ring on each tap */
+.mala-ripple {
+    position: absolute;
+    z-index: 1;
+    width: 72%;
+    aspect-ratio: 1;
+    border: 1.5px solid var(--mala-2);
+    border-radius: 50%;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.mala-ripple.go {
+    animation: ripple .6s var(--out);
+}
+
+@keyframes ripple {
+    0% {
+        opacity: .5;
+        transform: scale(1);
+    }
+
+    100% {
+        opacity: 0;
+        transform: scale(1.5);
+    }
+}
+
+.counter-float-naam {
+    position: absolute;
+    left: 50%;
+    top: 34%;
+    z-index: 5;
+    font-family: var(--font-dev);
+    font-size: 26px;
+    font-weight: 700;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0;
+    /* matches the ring rather than the app accent — a bright saffron naam over a
+       gold-to-red arc read as two unrelated oranges fighting */
+    color: var(--mala-2);
+}
+
+.counter-float-naam.show {
+    animation: floatUp .95s var(--out) forwards;
+}
+
+@keyframes floatUp {
+    0% {
+        opacity: 0;
+        transform: translate(-50%, 0) scale(.8);
+    }
+
+    20% {
+        opacity: 1;
+        transform: translate(-50%, -12px) scale(1);
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(calc(-50% + var(--dx, 0px)), -90px) scale(.92);
+    }
+}
+
+.split {
+    display: flex;
+    background: var(--card);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.split-cell {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 15px 14px;
+}
+
+.split-cell+.split-cell {
+    border-left: 1px solid var(--line);
+}
+
+.cell-cap {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--ink-2);
+}
+
+.cell-val {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: -.035em;
+    font-variant-numeric: tabular-nums;
+}
+
+/* ---------- HISTORY ---------- */
+/* ---- the curve leads; the switch sits right under the title ---- */
+.hist-trend {
+    margin-top: 14px;
+}
+
+/* ---- three facts under the curve, in one pill — the switch's shape ---- */
+.h-pill {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin-top: 22px;
+    padding: 12px 6px;
+    text-align: center;
+    background: var(--card);
+    border-radius: var(--r-pill);
+    box-shadow: var(--paper-hi), var(--paper-shadow);
+}
+
+.h-pill > div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    min-width: 0;
+}
+
+.h-pill > div + div {
+    border-left: .5px solid var(--line);
+}
+
+.h-pill b {
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: -.02em;
+    font-variant-numeric: tabular-nums;
+    color: var(--ink);
+}
+
+.h-pill span {
+    font-size: 11.5px;
+    font-weight: 600;
+    white-space: nowrap;
+    color: var(--ink-2);
+}
+
+/* ---- Week / Month / All time: a soft gold curve ----
+   One switch picks the span; the heading carries its total. The japs are a
+   smooth line with a gold wash beneath it, a dot on the picked day with a
+   thin drop line, and the day's number in an ink bubble above. Days still
+   to come are left blank rather than drawn as zeros. (app.js renderWeek) */
+.hist-seg {
+    margin-bottom: 18px;
+    box-shadow: none;
+}
+
+.hist-seg .seg-btn {
+    height: 36px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--ink-2);
+}
+
+.seg.has-thumb.hist-seg .seg-btn.active {
+    color: var(--on-ink);
+}
+
+.hist-seg .seg-thumb {
+    background: var(--ink);
+    background-image: var(--ink-grad);
+    box-shadow: var(--ink-shadow);
+}
+
+.trend {
+    position: relative;
+    margin-top: 10px;
+    touch-action: pan-y;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+.trend svg {
+    display: block;
+    width: 100%;
+    overflow: visible;
+}
+
+.tr-base {
+    stroke: var(--line);
+    stroke-width: 1;
+}
+
+/* ink line: black in light, white in dark, like the Week pill and tooltip */
+.tr-line {
+    fill: none;
+    stroke: var(--ink);
+    stroke-width: 2.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.tr-drop {
+    stroke: var(--ink);
+    stroke-width: 1.2;
+    opacity: .2;
+}
+
+.tr-dot {
+    fill: var(--ink);
+    stroke: var(--on-ink);
+    stroke-width: 2.5;
+}
+
+/* the picked day's number, in an ink bubble over its dot */
+.tr-tip {
+    position: absolute;
+    left: 0;
+    top: 0;
+    padding: 5px 10px;
+    font-size: 13px;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+    color: var(--on-ink);
+    background: var(--ink);
+    border-radius: 10px;
+    transform: translate(-50%, calc(-100% - 12px));
+    pointer-events: none;
+}
+
+.tr-tip::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: -4px;
+    width: 9px;
+    height: 9px;
+    margin-left: -4.5px;
+    background: inherit;
+    border-radius: 2px;
+    transform: rotate(45deg);
+}
+
+/* day / date labels under the curve, each centred on its point */
+.tr-x {
+    position: relative;
+    height: 18px;
+    margin-top: 8px;
+}
+
+.tr-x span {
+    position: absolute;
+    top: 0;
+    transform: translateX(-50%);
+    font-size: 12px;
+    font-weight: 600;
+    /* --ink-3 was too faint to read the days by */
+    color: var(--ink-2);
+}
+
+.tr-x .sel {
+    color: var(--ink);
+}
+
+.tr-x .today {
+    color: var(--ink);
+}
+
+/* opening: the line draws itself left to right and the wash fades up */
+.trend.grow .tr-line {
+    stroke-dasharray: var(--len);
+    animation: trDraw 1s var(--out) both;
+}
+
+.trend.grow .tr-area {
+    animation: trFade .9s var(--ios) .15s both;
+}
+
+.trend.grow .tr-dot,
+.trend.grow .tr-tip {
+    animation: trFade .3s var(--ios) .7s both;
+}
+
+@keyframes trDraw {
+    from {
+        stroke-dashoffset: var(--len);
+    }
+}
+
+@keyframes trFade {
+    from {
+        opacity: 0;
+    }
+}
+
+body.battery-saver .trend.grow * {
+    animation: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .trend.grow * {
+        animation: none !important;
+    }
+}
+
+/* rows — one grouped card per day, captioned like the Menu */
+.rows {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.activity-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 16px;
+}
+
+.activity-item+.activity-item {
+    border-top: 1px solid var(--line);
+}
+
+.activity-dot {
+    width: 7px;
+    height: 7px;
+    flex: none;
+    border-radius: 50%;
+    background: var(--mala-2);
+}
+
+.activity-info {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    flex: 1;
+    min-width: 0;
+}
+
+.activity-naam {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-family: var(--font-dev);
+    font-size: 17px;
+    font-weight: 600;
+}
+
+/* the day's counting: a bead in place of the dot, said in words */
+.activity-mala {
+    flex: none;
+    margin: 0 -4px;
+    font-size: 15px;
+    color: var(--ink);
+}
+
+.activity-what {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.activity-time {
+    flex: none;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--ink-2);
+}
+
+.empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    padding: 30px 24px 32px;
+    text-align: center;
+    background: var(--card);
+    border-radius: 18px;
+}
+
+.empty-ic {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    margin-bottom: 8px;
+    font-size: 24px;
+    color: var(--mala-2);
+    background: var(--bg-2);
+    border-radius: 50%;
+}
+
+.empty-title {
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: -.01em;
+    color: var(--ink);
+}
+
+.empty-sub {
+    max-width: 240px;
+    font-size: 13.5px;
+    line-height: 1.45;
+    color: var(--ink-2);
+}
+
+/* ---------- MENU (iOS grouped list) ---------- */
+/* one caption for every grouped list — Menu, Settings, History's days: small
+   tracked caps that sort the cards without competing with them */
+.group-cap {
+    padding: 0 4px 7px;
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: .09em;
+    text-transform: uppercase;
+    color: var(--ink-2);
+}
+
+/* the first section under a page title gets breathing room — "CONTACT" sat
+   tight against "Menu" */
+.nav-head + .group-cap {
+    margin-top: 16px;
+}
+
+.group {
+    background: var(--card);
+    border-radius: 18px;
+    overflow: hidden;
+}
+
+.row {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 16px;
+    font-size: 16px;
+    font-weight: 500;
+    text-align: left;
+    color: var(--ink);
+    transition: background .16s;
+}
+
+.row+.row {
+    border-top: 1px solid var(--line);
+}
+
+/* rows highlight rather than shrink, like a native list */
+.row {
+    --ps: 1;
+}
+
+.row.pressed {
+    background: var(--line);
+}
+
+/* Icon tile — what keeps a grouped list from reading as bare text. Soft
+   grainy: two close shades of one colour blending across the tile (lighter
+   from the top-left, deeper toward the bottom-right) under a soft film grain,
+   the same family as Auto start's icon on Home. Flat — no glossy shine, inner
+   shadow or coloured glow: those made the old jewel tiles look puffy, like
+   clay. Close hues read as one rich colour; wide ones read as a sticker.
+   WhatsApp wears its own mark. */
+.row-icon {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    flex: none;
+    overflow: hidden;
+    font-size: 18px;
+    color: #fff;
+    background:
+        radial-gradient(90% 90% at 18% 12%, var(--c1, #A3AEC2), transparent 72%),
+        radial-gradient(110% 110% at 85% 95%, var(--c3, #3A4458), transparent 72%),
+        var(--c2, #5B677E);
+    border-radius: 11px;
+}
+
+/* soft film grain, still — the same grain as .day-clip, gentler */
+.row-icon::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.15' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncR type='linear' slope='2.2' intercept='-.6'/%3E%3CfeFuncG type='linear' slope='2.2' intercept='-.6'/%3E%3CfeFuncB type='linear' slope='2.2' intercept='-.6'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='96' height='96' filter='url(%23g)'/%3E%3C/svg%3E") 0 0 / 48px 48px;
+    mix-blend-mode: overlay;
+    opacity: .4;
+    pointer-events: none;
+}
+
+.row-icon .ic {
+    position: relative;
+    z-index: 1;
+    stroke-width: 2.3;
+}
+
+/* filled glyphs (the WhatsApp mark, the star) */
+.row-icon .ic-fill {
+    fill: #fff;
+    font-size: 19px;
+}
+
+/* emerald into teal — WhatsApp */
+.t-green {
+    --c1: #5BE79A;
+    --c2: #10A86A;
+    --c3: #0B8576;
+}
+
+/* sky into indigo — feedback */
+.t-blue {
+    --c1: #5CB8FF;
+    --c2: #2F62F0;
+    --c3: #4B44E6;
+}
+
+/* saffron — fix battery */
+.t-orange {
+    --c1: #FFC54A;
+    --c2: #FF8414;
+    --c3: #F2603A;
+}
+
+/* coral into crimson — reminders not working */
+.t-red {
+    --c1: #FF8A78;
+    --c2: #EE3B5B;
+    --c3: #C82A70;
+}
+
+/* amethyst — about */
+.t-violet {
+    --c1: #B98BFF;
+    --c2: #7247F2;
+    --c3: #5638E0;
+}
+
+/* amber gold — rate us */
+.t-yellow {
+    --c1: #FFE066;
+    --c2: #FFB21C;
+    --c3: #FF8F2E;
+}
+
+/* deep teal — share */
+.t-teal {
+    --c1: #4FE3D2;
+    --c2: #12A9B8;
+    --c3: #0C7FA6;
+}
+
+/* graphite — privacy */
+.t-slate {
+    --c1: #A3AEC2;
+    --c2: #5B677E;
+    --c3: #3A4458;
+}
+
+/* bronze — terms */
+.t-stone {
+    --c1: #E8C08A;
+    --c2: #B9803F;
+    --c3: #8E5A2C;
+}
+
+.row-body {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+
+.row-text {
+    min-width: 0;
+}
+
+.row-sub {
+    font-family: var(--font-dev);
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.35;
+    color: var(--ink-2);
+}
+
+.version-sub {
+    font-size: 12px;
+    color: var(--ink-3);
+}
+
+.row-arrow {
+    font-size: 17px;
+    color: var(--ink-3);
+}
+
+/* Menu keeps the grouped paper surfaces and compact rows. */
+#menuPage .container {
+    gap: 0;
+}
+
+#menuPage .nav-head {
+    margin-bottom: 24px;
+}
+
+#menuPage .group-cap {
+    padding: 0 4px 8px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: .08em;
+}
+
+#menuPage .nav-head + .group-cap {
+    margin-top: 0;
+}
+
+#menuPage .group + .group-cap {
+    margin-top: 20px;
+}
+
+#menuPage .row {
+    position: relative;
+    min-height: 62px;
+    padding: 11px 16px;
+    line-height: 1.3;
+}
+
+#menuPage .row + .row {
+    border-top: 0;
+}
+
+#menuPage .row + .row::before {
+    content: '';
+    position: absolute;
+    left: 68px;
+    right: 16px;
+    top: 0;
+    height: 1px;
+    background: var(--line);
+}
+
+/* Menu: rich jewel tiles with crisp white glyphs (2026-11-24, replaces the
+   pastel tiles with foil strokes, which read as flat pastel on a phone).
+   The shared .row-icon recipe (light corner, deep corner, film grain), with
+   deeper, more saturated stops so each tile holds its own next to bold apps. */
+#menuPage .row-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 13px;
+    color: #fff;
+    background:
+        radial-gradient(95% 95% at 15% 8%, var(--c1), transparent 70%),
+        radial-gradient(115% 115% at 88% 98%, var(--c3), transparent 70%),
+        var(--c2);
+}
+
+#menuPage .row-icon .ic {
+    font-size: 22px;
+    stroke-width: 2.3;
+}
+
+#menuPage .row-icon .ic-fill {
+    fill: #fff;
+    font-size: 22px;
+}
+
+#menuPage .t-green  { --c1: #4EE39A; --c2: #0FA968; --c3: #077560; }
+
+/* WhatsApp wears its own logo (assets/icons/whatsapp.png): no tile, no grain */
+#menuPage .row-icon-brand {
+    background: none;
+    overflow: visible;
+}
+
+#menuPage .row-icon-brand::after {
+    display: none;
+}
+
+#menuPage .row-icon-brand img {
+    display: block;
+    width: 32px;
+    height: 32px;
+}
+
+/* the user's glyph icons (Feedback, Reminders, Rate). The solid black ones
+   (.ri-ink) match About and Share; dark mode inverts them to white */
+#menuPage .row-icon-themed img {
+    width: 30px;
+    height: 30px;
+}
+
+body.dark #menuPage .row-icon-themed .ri-ink {
+    filter: invert(1);
+}
+
+/* two-file glyphs (Reminders: black or white bell, red badge in both) */
+#menuPage .row-icon-themed .ri-dark,
+body.dark #menuPage .row-icon-themed .ri-light {
+    display: none;
+}
+
+body.dark #menuPage .row-icon-themed .ri-dark {
+    display: block;
+}
+
+/* coloured glyphs (Feedback, blue): a touch brighter on dark */
+body.dark #menuPage .row-icon-themed .ri-color {
+    filter: brightness(1.3);
+}
+
+/* drawn glyphs (About): ink, so black in light and white in dark */
+#menuPage .row-icon-glyph svg {
+    display: block;
+    width: 28px;
+    height: 28px;
+    color: var(--ink);
+}
+
+/* Feedback: a blue envelope (a touch brighter on dark) */
+#menuPage .glyph-feedback svg {
+    color: #2B67F2;
+}
+
+body.dark #menuPage .glyph-feedback svg {
+    color: #5B8CFF;
+}
+
+/* Legal: teal shield, violet page (a touch brighter on dark) */
+#menuPage .glyph-privacy svg {
+    color: #13A5B4;
+}
+
+#menuPage .glyph-terms svg {
+    color: #7849F2;
+}
+
+body.dark #menuPage .glyph-privacy svg {
+    color: #2CC4D3;
+}
+
+body.dark #menuPage .glyph-terms svg {
+    color: #9A76FF;
+}
+
+/* open glyphs (the share arrow) fill less of their box than a disc does */
+#menuPage .row-icon-glyph.glyph-lg svg {
+    width: 32px;
+    height: 32px;
+}
+#menuPage .t-blue   { --c1: #6CC2FF; --c2: #2B67F2; --c3: #3326C9; }
+#menuPage .t-red    { --c1: #FF8C73; --c2: #EE344F; --c3: #B81B5E; }
+#menuPage .t-violet { --c1: #C29BFF; --c2: #7849F2; --c3: #4826C4; }
+#menuPage .t-yellow { --c1: #FFD860; --c2: #FFA01A; --c3: #EE6A1C; }
+#menuPage .t-teal   { --c1: #FF96CF; --c2: #E5439A; --c3: #A82278; }
+#menuPage .t-slate  { --c1: #5EE6D8; --c2: #13A5B4; --c3: #0A6590; }
+#menuPage .t-stone  { --c1: #A3ABFF; --c2: #5A61E6; --c3: #3534AE; }
+
+#menuPage .row-sub {
+    font-size: 12.5px;
+    line-height: 1.4;
+}
+
+#menuPage .row-arrow {
+    flex: none;
+    font-size: 14px;
+}
+
+#menuPage .version {
+    margin-top: 24px;
+}
+
+.row-num {
+    display: grid;
+    place-items: center;
+    width: 24px;
+    height: 24px;
+    flex: none;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--on-ink);
+    background: var(--ink);
+    border-radius: 50%;
+}
+
+.version {
+    padding: 8px 0 0;
+    font-size: 13px;
+    text-align: center;
+    color: var(--ink-3);
+}
+
+/* ---------- TAB BAR ---------- */
+.nav {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 60;
+    display: flex;
+    height: calc(var(--tab-h) + var(--safe-b));
+    padding-bottom: var(--safe-b);
+    background: var(--card);
+    border-top: 1px solid var(--line);
+}
+
+.nav-btn {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: .01em;
+    /* ink-3 was ~2:1 on the cream — inactive labels need to stay legible */
+    color: var(--ink-2);
+    transition: color .22s var(--ios);
+}
+
+/* the icon sits on a soft pill when its tab is active — colour alone was too
+   faint a "you are here" */
+.nav-ic {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 56px;
+    height: 30px;
+}
+
+.nav-ic::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: var(--r-pill);
+    background: var(--bg-2);
+    opacity: 0;
+    transform: scaleX(.5);
+    transition: opacity .2s var(--ios), transform .38s var(--spring);
+}
+
+.nav-btn .ic {
+    position: relative;
+    font-size: 23px;
+    transition: transform .3s var(--spring), scale .5s var(--release);
+}
+
+.nav-btn.active {
+    color: var(--ink);
+}
+
+.nav-btn.active .nav-ic::before {
+    opacity: 1;
+    transform: none;
+}
+
+/* the tab stays put; its icon takes the press */
+.nav-btn {
+    --ps: 1;
+}
+
+.nav-btn.pressed .ic {
+    scale: .84;
+    transition: transform .3s var(--spring), scale .1s var(--press);
+}
+
+/* ---------- SHEETS ---------- */
+.settings-panel {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.settings-panel.open {
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.settings-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, .32);
+    opacity: 0;
+    transition: opacity .4s var(--ios);
+}
+
+.settings-panel.open .settings-backdrop {
+    opacity: 1;
+}
+
+/* fade at the bottom edge — signals "there's more" without a scrollbar.
+   Only present while there is actually more to scroll to. */
+.settings-content::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 44px;
+    background: linear-gradient(180deg, transparent, var(--bg-3) 65%);
+    border-radius: 0 0 var(--r-sheet) var(--r-sheet);
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity .25s var(--ios);
+}
+
+.settings-content.more::after {
+    opacity: 1;
+}
+
+.settings-content {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    max-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    padding: 8px 20px calc(20px + var(--safe-b));
+    background: var(--bg-3);
+    border-radius: var(--r-sheet) var(--r-sheet) 0 0;
+    transform: translateY(100%);
+    transition: transform .46s var(--ios);
+}
+
+.settings-panel.open .settings-content {
+    transform: none;
+}
+
+.grabber {
+    width: 36px;
+    height: 5px;
+    margin: 0 auto 10px;
+    flex: none;
+    border-radius: var(--r-pill);
+    background: var(--ink-3);
+    opacity: .5;
+}
+
+.sheet-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 4px 0 16px;
+}
+
+.sheet-head h2 {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: -.03em;
+}
+
+.sheet-close {
+    width: 32px;
+    height: 32px;
+    flex: none;
+    display: grid;
+    place-items: center;
+    font-size: 17px;
+    color: var(--ink-2);
+    background: var(--bg-2);
+    border-radius: 50%;
+    transition: transform .18s var(--spring);
+}
+
+.sheet-close {
+    --ps: .86;
+}
+
+.settings-scroll {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    padding-bottom: 4px;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    /* required for a flex child to shrink below its content and actually scroll */
+    min-height: 0;
+}
+
+/* Without this, revealing a row makes the container squeeze its children
+   instead of scrolling — and .group's overflow:hidden then clips the rows
+   inside it, so settings appear to vanish. */
+.settings-scroll>*,
+.modal-content>* {
+    flex-shrink: 0;
+}
+
+/* toggle */
+.toggle {
+    position: relative;
+    flex: none;
+    width: 51px;
+    height: 31px;
+    cursor: pointer;
+}
+
+.toggle input {
+    position: absolute;
+    width: 0;
+    height: 0;
+    opacity: 0;
+}
+
+.track {
+    position: absolute;
+    inset: 0;
+    border-radius: var(--r-pill);
+    background: var(--ink-3);
+    transition: background .3s var(--ios);
+}
+
+.track::after {
+    content: '';
+    position: absolute;
+    left: 2px;
+    top: 2px;
+    width: 27px;
+    height: 27px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, .18);
+    transition: transform .3s var(--ios), background .3s var(--ios);
+}
+
+/* on = iOS green, now that the whole app wears iOS neutrals; the knob stays
+   white in both themes, as on iOS */
+.toggle input:checked+.track {
+    background: var(--green);
+}
+
+.toggle input:checked+.track::after {
+    transform: translateX(20px);
+}
+
+/* ---------- SETTINGS SHEET CONTENT ---------- */
+.set-sect {
+    display: flex;
+    flex-direction: column;
+}
+
+/* volume: named like every other row, its % on the right — then the slider,
+   and the round play button to hear it. The % turns ink while the thumb is
+   held (app.js adds .dragging), and lingers a beat after. */
+.vol-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    column-gap: 14px;
+    row-gap: 4px;
+    padding-top: 14px;
+    padding-bottom: 10px;
+}
+
+/* over the slider only, so the % sits at the end of the track it measures */
+.vol-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.vol-val {
+    font-size: 15px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    color: var(--ink-2);
+    transition: color .2s var(--ios);
+}
+
+.vol-row.dragging .vol-val {
+    color: var(--ink);
+}
+
+.vol-track {
+    grid-column: 1;
+    grid-row: 2;
+    min-width: 0;
+    display: flex;
+}
+
+.vol-play {
+    grid-column: 2;
+    grid-row: 2;
+    flex: none;
+    width: 34px;
+    height: 34px;
+    display: grid;
+    place-items: center;
+    font-size: 15px;
+    color: var(--on-ink);
+    background: var(--ink);
+    border-radius: 50%;
+    transition: transform .18s var(--spring);
+}
+
+.vol-play .ic {
+    margin-left: 2px;   /* optical centre of a triangle sits left of its box */
+}
+
+.vol-play {
+    --ps: .86;
+}
+
+/* Track fill is a hard-stop background driven by --pct from app.js — the only
+   way to colour the filled part in Chromium without extra elements. */
+.vol-range {
+    flex: 1;
+    min-width: 0;
+    height: 28px;
+    background: transparent;
+    -webkit-appearance: none;
+    appearance: none;
+    cursor: pointer;
+}
+
+.vol-range::-webkit-slider-runnable-track {
+    height: 4px;
+    border-radius: var(--r-pill);
+    background: linear-gradient(90deg, var(--ink) var(--pct, 100%), var(--line) var(--pct, 100%));
+}
+
+.vol-range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 22px;
+    height: 22px;
+    margin-top: -9px;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 0 0 .5px rgba(0, 0, 0, .06), 0 2px 6px rgba(0, 0, 0, .22);
+    transition: transform .18s var(--spring);
+}
+
+.vol-range:active::-webkit-slider-thumb {
+    transform: scale(1.15);
+}
+
+/* reminder style: named like every other row, then all its chips */
+.style-block {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.style-cap {
+    padding: 0 16px;
+}
+
+/* all styles visible at once, wrapping onto a second line as needed */
+/* Five styles in two full-width rows — three, then two wider — so nothing is
+   left hanging on a line of its own (wrapping chips stranded "Notification") */
+.style-row {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 7px;
+    padding: 0 16px;
+}
+
+.style-row .seg-btn {
+    grid-column: span 2;
+    min-width: 0;
+    height: 36px;
+    padding: 0 8px;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--ink);
+    background: var(--bg-2);
+}
+
+.style-row .seg-btn:nth-child(n+4) {
+    grid-column: span 3;
+}
+
+.style-row .seg-btn.active {
+    color: var(--on-ink);
+    background: var(--ink);
+    box-shadow: none;
+}
+
+/* inside a card the mini segmented control needs its own track, and the
+   selection reads as ink — the same mark as a chosen style above it */
+.group .seg-mini {
+    background: var(--bg-2);
+}
+
+.group .seg-mini .seg-btn {
+    min-width: 42px;
+}
+
+.group .seg-mini .seg-btn.active {
+    color: var(--on-ink);
+    background: var(--ink);
+    box-shadow: none;
+}
+
+.ghost {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    height: 46px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink);
+    background: var(--card);
+    border-radius: var(--r-pill);
+    transition: transform .18s var(--spring);
+}
+
+.ghost .ic {
+    font-size: 17px;
+}
+
+.ghost {
+    --ps: .965;
+}
+
+/* Only rendered when a permission is missing (app.js hides it otherwise), so
+   it can afford to be noticed: a saffron-tinted strip at the top of the sheet. */
+.perm-info {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 11px 14px;
+    font-size: 13.5px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--mala-2);
+    background: rgba(226, 174, 58, .12);
+    border-radius: 14px;
+}
+
+.perm-info::before {
+    content: '';
+    width: 7px;
+    height: 7px;
+    flex: none;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+/* the sheet's one action, closing it out */
+.test-btn {
+    height: 50px;
+    font-size: 15px;
+}
+
+.test-btn .ic {
+    font-size: 18px;
+}
+
+/* ---------- REMINDER POPUP (in-app preview of the native overlay) ----------
+   Whisper is a DOM pill. Veil, Ember and Aurora have no container at all —
+   they're painted on the .stage canvas by PopupStage in app.js, mirroring
+   what OverlayService draws natively. */
+.popup {
+    position: fixed;
+    left: 50%;
+    top: calc(var(--safe-t) + 16px);
+    z-index: 900;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.popup-naam {
+    font-family: var(--font-naam);
+    font-weight: 400;
+    line-height: 1.2;
+    text-align: center;
+    color: var(--ink);
+}
+
+.popup.show {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+/* --- Whisper: slim pill, naam only --- */
+.popup.whisper {
+    padding: 11px 26px 13px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--r-pill);
+    box-shadow: 0 10px 26px -12px rgba(0, 0, 0, .35);
+    transform: translate(-50%, -70px);
+    transition: opacity .3s var(--ios), transform .62s var(--spring);
+}
+
+.popup.whisper .popup-naam {
+    font-size: 26px;
+}
+
+.popup.whisper.show {
+    transform: translate(-50%, 0);
+}
+
+/* only the Notification style shows the app line */
+.popup-app {
+    display: none;
+}
+
+/* --- Notification: a heads-up card, the way Android draws one --- */
+.popup.notify {
+    left: 12px;
+    right: 12px;
+    align-items: flex-start;
+    gap: 2px;
+    padding: 12px 16px 14px;
+    background: #FFFFFF;
+    border-radius: 22px;
+    box-shadow: 0 8px 28px -8px rgba(0, 0, 0, .35);
+    transform: translateY(-120%);
+    transition: opacity .3s var(--ios), transform .45s var(--out);
+}
+
+.popup.notify.show {
+    transform: none;
+}
+
+.popup.notify .popup-app {
+    display: block;
+    font-size: 12px;
+    color: #6B6B6B;
+}
+
+.popup.notify .popup-naam {
+    font-family: var(--font-dev);
+    font-size: 17px;
+    font-weight: 600;
+    color: #1A1A1A;
+}
+
+/* --- the boxless styles' canvas: full width, top edge, height set by JS ---
+   The canvas animates its own arrival, so .show switches on instantly; only
+   the exit is CSS — a fade with a slight lift. */
+.stage {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 900;
+    width: 100%;
+    height: 0;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+}
+
+.stage.show {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.stage.out {
+    opacity: 0;
+    visibility: visible;
+    transform: translateY(-10px);
+    transition: opacity .36s var(--ios), transform .42s var(--ios);
+}
+
+/* ---------- MODALS (bottom sheets) ---------- */
+/* hidden only after its close animation has played (sheet .46s, pop .3s);
+   pointer-events go at once, so a closing modal never blocks a tap */
+.modal {
+    position: fixed;
+    inset: 0;
+    z-index: 500;
+    visibility: hidden;
+    pointer-events: none;
+    transition: visibility 0s .46s;
+}
+
+.modal.show {
+    visibility: visible;
+    pointer-events: auto;
+    transition-delay: 0s;
+}
+
+.modal-backdrop {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, .32);
+    opacity: 0;
+    transition: opacity .4s var(--ios);
+}
+
+.modal.show .modal-backdrop {
+    opacity: 1;
+}
+
+.modal-content {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    max-height: 90vh;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 8px 20px calc(22px + var(--safe-b));
+    background: var(--bg-3);
+    border-radius: var(--r-sheet) var(--r-sheet) 0 0;
+    transform: translateY(100%);
+    transition: transform .46s var(--ios);
+}
+
+.modal.show .modal-content {
+    transform: none;
+}
+
+.modal-desc {
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--ink-2);
+}
+
+.modal-content textarea,
+.modal-content input[type=text],
+.modal-content input[type=tel] {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--ink);
+    background: var(--card);
+    border: 2px solid transparent;
+    border-radius: var(--r-tile);
+    resize: vertical;
+    transition: border-color .2s;
+}
+
+.modal-content textarea:focus,
+.modal-content input[type=text]:focus,
+.modal-content input[type=tel]:focus {
+    border-color: var(--ink);
+}
+
+.modal-content textarea::placeholder,
+.modal-content input::placeholder {
+    color: var(--ink-3);
+}
+
+#feedbackForm {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* Privacy policy and Terms: one line up top, a few plain lines in a card,
+   date and contact under it */
+.legal-short {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.legal-lead {
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: -.01em;
+    line-height: 1.25;
+    color: var(--ink);
+}
+
+.legal-list {
+    list-style: none;
+    padding: 2px 14px;
+    background: var(--card);
+    border-radius: 16px;
+}
+
+.legal-list li {
+    position: relative;
+    padding: 11px 0 11px 16px;
+    font-size: 15px;
+    line-height: 1.4;
+    color: var(--ink);
+}
+
+.legal-list li + li {
+    border-top: .5px solid var(--line);
+}
+
+.legal-list li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 19px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--ink);
+}
+
+.legal-foot {
+    padding: 0 4px;
+    font-size: 13px;
+    color: var(--ink-2);
+}
+
+.brand-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    max-height: 50vh;
+    overflow-y: auto;
+}
+
+.brand-btn {
+    padding: 15px 10px;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--ink);
+    background: var(--card);
+    border-radius: 14px;
+    transition: transform .18s var(--spring);
+}
+
+.brand-btn {
+    --ps: .95;
+}
+
+.custom-naam-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.field label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink-2);
+}
+
+#customNaamInput {
+    font-family: var(--font-dev);
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.field-cap {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink-2);
+}
+
+/* ---------- MAKE VOICE ----------
+   An ink-outlined button turns
+   into a small player once the voice exists: play, a waveform that fills as
+   it speaks, and Redo. */
+.make-voice {
+    position: relative;
+    overflow: hidden;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink);
+    background: var(--card);
+    border: 1.5px solid var(--ink);
+    border-radius: 14px;
+    transition: opacity .2s var(--ios), background-color .2s var(--ios);
+    --ps: .97;
+}
+
+.make-voice .ic {
+    font-size: 17px;
+}
+
+/* an uploaded MP3 has its own voice — the picker steps aside */
+.voice-pick.hide {
+    display: none;
+}
+
+.make-voice:disabled {
+    opacity: .35;
+}
+
+/* making: quiet grey with the same sheen Start uses while it waits */
+.make-voice.busy {
+    pointer-events: none;
+    color: var(--ink-2);
+    background: var(--bg-2);
+    border-color: transparent;
+}
+
+.make-voice.busy::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(100deg, transparent 20%, var(--cta-glint) 50%, transparent 80%);
+    transform: translateX(-100%);
+    animation: ctaWave 1.1s var(--ios) infinite;
+}
+
+.make-voice.busy .ic {
+    animation: sparkTurn 1.1s var(--ios) infinite;
+}
+
+@keyframes sparkTurn {
+    to {
+        transform: rotate(90deg);
+    }
+}
+
+/* ---------- RECORD YOUR OWN ----------
+   One action under the picker: Make voice, or Record when "My voice" is picked
+   (.mine). Recording, it goes quiet grey like Make voice does while making:
+   a breathing dot, "Tap to stop", and the time. */
+.voice-make-row {
+    display: flex;
+}
+
+.voice-make-row > .make-voice {
+    flex: 1;
+    min-width: 0;
+}
+
+.voice-make-row.mine > .make-voice:not(.rec-btn),
+.voice-make-row:not(.mine) > .rec-btn {
+    display: none;
+}
+
+.rec-live {
+    display: none;
+}
+
+.voice-make-row.recording .rec-btn > .ic,
+.voice-make-row.recording .rec-label {
+    display: none;
+}
+
+.voice-make-row.recording .rec-btn {
+    color: var(--ink);
+    background: var(--bg-2);
+    border-color: transparent;
+}
+
+.voice-make-row.recording .rec-live {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.rec-dot {
+    flex: none;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--red);
+    animation: recBreathe 1.2s var(--ios) infinite;
+}
+
+@keyframes recBreathe {
+    50% { opacity: .25; }
+}
+
+.rec-time {
+    margin-left: 4px;
+    font-weight: 500;
+    color: var(--ink-2);
+    font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .rec-dot {
+        animation: none;
+    }
+}
+
+.voice-player {
+    height: 56px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 8px;
+    background: var(--card);
+    border-radius: 14px;
+}
+
+.vp-play {
+    width: 40px;
+    height: 40px;
+    flex: none;
+    display: grid;
+    place-items: center;
+    color: var(--on-ink);
+    background: var(--ink);
+    border-radius: 50%;
+    --ps: .92;
+}
+
+.vp-play .ic {
+    font-size: 17px;
+}
+
+.vp-play:not(.playing) .ic {
+    margin-left: 2px;
+}
+
+/* two copies of the bars: grey underneath, ink on top clipped to how far
+   the voice has played (--p, 0–1, set per frame while it plays) */
+.vp-wave {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    height: 28px;
+}
+
+.vp-wave .bars {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    gap: 2.5px;
+}
+
+.vp-wave .bars i {
+    flex: 1;
+    border-radius: 2px;
+    background: var(--ink-3);
+}
+
+.vp-wave .bars.lit {
+    clip-path: inset(0 calc((1 - var(--p, 0)) * 100%) 0 0);
+}
+
+.vp-wave .bars.lit i {
+    background: var(--ink);
+}
+
+.vp-redo {
+    flex: none;
+    height: 34px;
+    padding: 0 12px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink);
+    background: var(--bg-2);
+    border-radius: 10px;
+    --ps: .94;
+}
+
+.voice-alt {
+    align-self: center;
+    padding: 4px 8px;
+    font-size: 13px;
+    color: var(--ink-2);
+}
+
+.voice-alt b {
+    font-weight: 600;
+    color: var(--ink);
+}
+
+.update-modal {
+    text-align: center;
+}
+
+/* This sheet is built in JS, so it never inherited the heading style the other
+   sheets get from .sheet-head h2 — the title was falling back to the browser's
+   default <h3>. */
+.update-modal h3 {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -.03em;
+}
+
+/* The update popup: a small card in the middle of the screen (.modal.pop) —
+   a soft rainbow sweeping across its top, the title, one quiet line, Update
+   and Later. */
+:is(#updateModal, #whatsNewModal) .update-modal {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+    overflow: hidden;
+    padding: 118px 22px 12px;
+}
+
+:is(#updateModal, #whatsNewModal) .update-modal > :not(.update-bow) {
+    position: relative;
+}
+
+/* A soft rainbow streak across the upper right: see-through bands, blurred
+   the way light is, rising from the left side to the top-right corner and
+   melting away toward the left. (It is a slice of a very large ring whose
+   top sits at the card's right edge, so the bands lean with a slight bow.)
+   A light drifts along it while the popup is open. */
+.update-bow {
+    position: absolute;
+    left: 100%;
+    top: -197px;
+    width: 1876px;
+    height: 1876px;
+    transform: translateX(-50%);
+    border-radius: 50%;
+    pointer-events: none;
+    background: radial-gradient(circle closest-side,
+        transparent 72%, rgba(120, 80, 255, .75) 73%,
+        rgba(40, 150, 255, .8) 74.4%, rgba(40, 210, 140, .8) 75.8%,
+        rgba(255, 225, 60, .85) 77.2%, rgba(255, 150, 40, .85) 78.6%,
+        rgba(255, 60, 80, .8) 80%, rgba(255, 60, 80, 0) 81.2%);
+    filter: blur(3px);
+    /* melts away toward the card's left side */
+    -webkit-mask: linear-gradient(to right, transparent calc(50% - 330px), #000 calc(50% - 150px));
+    mask: linear-gradient(to right, transparent calc(50% - 330px), #000 calc(50% - 150px));
+}
+
+.update-bow::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    /* brightest straight up — the top-right corner — and swung left from there */
+    background: conic-gradient(rgba(255, 255, 255, .75), transparent 6deg 354deg, rgba(255, 255, 255, .75));
+    -webkit-mask: radial-gradient(circle closest-side, transparent 72%, #000 73%, #000 80%, transparent 81.2%);
+    mask: radial-gradient(circle closest-side, transparent 72%, #000 73%, #000 80%, transparent 81.2%);
+    mix-blend-mode: soft-light;
+    transform: rotate(-24deg);
+}
+
+:is(#updateModal, #whatsNewModal).show .update-bow {
+    animation: bowBreathe 4s ease-in-out infinite alternate;
+}
+
+:is(#updateModal, #whatsNewModal).show .update-bow::after {
+    animation: bowShine 5s ease-in-out infinite alternate;
+}
+
+@keyframes bowBreathe {
+    from { opacity: .75; }
+    to { opacity: 1; }
+}
+
+@keyframes bowShine {
+    from { transform: rotate(-24deg); }
+    to { transform: rotate(0deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    :is(#updateModal, #whatsNewModal).show .update-bow,
+    :is(#updateModal, #whatsNewModal).show .update-bow::after {
+        animation: none;
+    }
+}
+
+.update-modal h3 {
+    font-size: 20px;
+}
+
+.update-modal .modal-desc {
+    margin: 2px auto 18px;
+    font-family: var(--font-dev);
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--ink-2);
+    text-wrap: balance;
+}
+
+/* ---------- ABOUT ---------- */
+.about-sheet {
+    align-items: center;
+    gap: 6px;
+    text-align: center;
+}
+
+/* Android crops an adaptive icon's foreground to its middle two-thirds on a
+   white background — do the same, as the welcome mock does */
+.about-icon {
+    width: 76px;
+    height: 76px;
+    margin: 10px 0 8px;
+    overflow: hidden;
+    background: #fff;
+    border-radius: 22px;
+    box-shadow: 0 0 0 1px var(--line), 0 14px 30px -14px rgba(0, 0, 0, .45);
+}
+
+/* the holo app icon (icons/app-icon-holo.png) is full-bleed white, so no zoom */
+.about-icon img {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.about-name {
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: -.035em;
+}
+
+.about-tag {
+    font-family: var(--font-dev);
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--mala-2);
+}
+
+.about-text {
+    max-width: 300px;
+    margin: 10px 0 4px;
+    font-family: var(--font-dev);
+    font-size: 16.5px;
+    line-height: 1.55;
+    color: var(--ink);
+    opacity: .75;
+}
+
+.about-note {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 12px;
+    font-family: var(--font-dev);
+    font-size: 14px;
+    color: var(--ink-2);
+}
+
+.about-note .ic {
+    flex: none;
+    font-size: 16px;
+}
+
+.about-sheet .cta {
+    align-self: stretch;
+}
+
+.keep-num .ic {
+    font-size: 15px;
+    stroke-width: 2.6;
+}
+
+/* ---------- KEEP-ALIVE GUIDE ---------- */
+.keep-warn {
+    padding: 13px 15px;
+    font-family: var(--font-dev);
+    font-size: 15.5px;
+    line-height: 1.5;
+    color: var(--ink);
+    background: rgba(226, 174, 58, .12);
+    border-radius: var(--r-tile);
+}
+
+.keep-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    list-style: none;
+}
+
+.keep-step {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 14px 15px;
+    background: var(--card);
+    border-radius: var(--r-tile);
+}
+
+.keep-num {
+    display: grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    flex: none;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--on-ink);
+    background: var(--ink);
+    border-radius: 50%;
+}
+
+.keep-step.done .keep-num {
+    color: #fff;
+    background: var(--green);
+}
+
+.keep-body {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    flex: 1;
+    min-width: 0;
+}
+
+.keep-t {
+    font-family: var(--font-dev);
+    font-size: 16.5px;
+    font-weight: 600;
+    color: var(--ink);
+}
+
+.keep-s {
+    font-family: var(--font-dev);
+    font-size: 14.5px;
+    line-height: 1.45;
+    color: var(--ink-2);
+}
+
+.keep-step.done .keep-t {
+    color: var(--ink-2);
+}
+
+.keep-act {
+    flex: none;
+    height: 36px;
+    padding: 0 15px;
+    font-family: var(--font-dev);
+    font-size: 14.5px;
+    font-weight: 600;
+    color: var(--on-ink);
+    background: var(--ink);
+    border-radius: var(--r-pill);
+    transition: transform .18s var(--spring);
+}
+
+.keep-act {
+    --ps: .92;
+}
+
+.keep-more {
+    font-family: var(--font-dev);
+    font-size: 14.5px;
+    color: var(--ink-2);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.keep-intro {
+    font-family: var(--font-dev);
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--ink-2);
+}
+
+/* the step to do now leads; the rest wait their turn */
+.keep-step.next {
+    box-shadow: var(--paper-hi), var(--paper-shadow), inset 0 0 0 1.5px var(--accent);
+}
+
+.keep-step.next .keep-num {
+    background: var(--accent);
+}
+
+/* its own screen wasn't on this phone and App info opened instead */
+.keep-hint {
+    margin-top: 3px;
+    font-family: var(--font-dev);
+    font-size: 13.5px;
+    line-height: 1.4;
+    color: var(--mala-2);
+}
+
+/* done, but its screen can be opened again */
+.keep-act.again {
+    color: var(--ink);
+    background: transparent;
+    box-shadow: inset 0 0 0 1px var(--ink-3);
+}
+
+/* the lock step has nothing to open: a small Recents card, its lock settling on */
+.keep-art {
+    position: relative;
+    flex: none;
+    width: 32px;
+    height: 42px;
+}
+
+.keep-art i {
+    position: absolute;
+    inset: 5px 0 0;
+    display: grid;
+    place-items: center;
+    background: rgba(128, 128, 128, .14);
+    border-radius: 7px;
+    box-shadow: inset 0 0 0 1px rgba(128, 128, 128, .2);
+}
+
+/* the card behind it, peeking over the top */
+.keep-art i:first-child {
+    inset: 0 5px 9px;
+    opacity: .5;
+}
+
+.keep-art .ic {
+    font-size: 15px;
+    color: var(--accent);
+    animation: keep-lock 2.8s var(--spring) infinite;
+}
+
+@keyframes keep-lock {
+    0%, 16% { opacity: 0; transform: translateY(-8px) scale(.6); }
+    34%, 84% { opacity: 1; transform: none; }
+    100% { opacity: 0; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .keep-art .ic {
+        animation: none;
+    }
+}
+
+/* Troubleshoot row: steps still left on this phone */
+.row.attn .row-sub {
+    color: var(--red);
+}
+
+/* brand picker: "detect it for me" spans the grid, above the brands */
+.brand-btn.auto {
+    grid-column: 1 / -1;
+    font-family: var(--font-dev);
+    color: var(--accent);
+}
+
+/* "add your own naam" can be opened from the welcome flow, which sits above
+   ordinary sheets — this one has to sit above it (still under popup and toast) */
+#customNaamModal {
+    z-index: 850;
+}
+
+.wl-later {
+    height: 44px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink-2);
+}
+
+/* ---------- TOAST ---------- */
+.toast {
+    position: fixed;
+    left: 50%;
+    bottom: calc(var(--tab-h) + var(--safe-b) + 18px);
+    z-index: 950;
+    /* left:50% leaves only half the screen to lay out in — without this, short
+       messages wrapped onto two lines */
+    width: max-content;
+    max-width: 86vw;
+    padding: 13px 20px;
+    font-size: 15px;
+    font-weight: 500;
+    text-align: center;
+    color: var(--on-ink);
+    background: var(--ink);
+    border-radius: var(--r-pill);
+    opacity: 0;
+    transform: translate(-50%, 14px) scale(.96);
+    pointer-events: none;
+    transition: all .34s var(--out);
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translate(-50%, 0) scale(1);
+}
+
+/* ---------- CONFETTI (mala complete) ---------- */
+/* Diya sparks, not confetti: soft glowing motes that rise, drift and fade.
+   Square orange flakes spinning outward read as a party popper. */
+.petal {
+    position: fixed;
+    z-index: 940;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: radial-gradient(circle, #FFF6D8 0%, #F2C65A 55%, rgba(240, 190, 80, 0) 72%);
+    box-shadow: 0 0 10px 2px rgba(240, 190, 80, .5);
+    pointer-events: none;
+    animation: spark 1.5s var(--out) forwards;
+}
+
+@keyframes spark {
+    0% {
+        opacity: 0;
+        transform: translate(0, 0) scale(.6);
+    }
+
+    15% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+        transform: translate(var(--drift, 0), -150px) scale(.35);
+    }
+}
+
+/* ---------- MATERIALS ----------
+   Two surfaces, used everywhere, so the app reads as one crafted thing:
+   PAPER — cards, tiles, groups: a hairline of light on the top edge and a
+     soft, low shadow, so they sit on the page instead of being printed on it.
+   INK — whatever is chosen: the Start pill's top-lit gradient and shadow.
+   Recessed tracks (segmented controls) sink slightly, so the pill riding in
+   them reads as raised. Battery saver drops every shadow (see the end). */
+:root {
+    --paper-hi: inset 0 1px 0 rgba(255, 255, 255, .72);
+    --paper-shadow: 0 1px 1px rgba(0, 0, 0, .03), 0 10px 22px -18px rgba(0, 0, 0, .22);
+    /* INK is flat, like the Start button: no top-lit gloss, no drop shadow —
+       every black pill (picked naam, sliding thumbs, tab bar, tiles) matches */
+    --ink-grad: none;
+    --ink-shadow: none;
+    --recess: inset 0 1px 2px rgba(0, 0, 0, .08);
+}
+
+body.dark {
+    --paper-hi: inset 0 1px 0 rgba(255, 255, 255, .045);
+    --paper-shadow: 0 1px 0 rgba(0, 0, 0, .45);
+    --ink-grad: none;
+    --ink-shadow: none;
+    --recess: inset 0 1px 2px rgba(0, 0, 0, .45);
+}
+
+.naam-btn,
+.group,
+.split,
+.keep-step {
+    box-shadow: var(--paper-hi), var(--paper-shadow);
+}
+
+/* ---------- THE NAAM CARD: LIQUID GLASS ----------
+   Two soft pools of light drift slowly behind the card — a cool grey-blue
+   and a warm stone — and show through its milky glass. A bright hairline
+   traces the glass's edge and a lit top lip catches the light; a soft shadow
+   lifts it off the page. The lights move by transform only (no repaint), and
+   rest under battery saver and reduced motion.
+   No backdrop-filter, and no filter on the lights either: a CSS blur on a
+   moving layer is redone by the GPU on every frame, forever. Each light is
+   a soft radial gradient instead — the blur painted in once — sized up so
+   its fall-off matches the old blur(32px), and the drift only moves it. */
+.hero-wrap {
+    position: relative;
+    isolation: isolate;
+}
+
+.hero-light {
+    position: absolute;
+    z-index: -1;
+    border-radius: 50%;
+    background: radial-gradient(closest-side, rgba(var(--hl), 1) 30%, rgba(var(--hl), .55) 58%,
+            rgba(var(--hl), .16) 80%, rgba(var(--hl), 0) 100%);
+    pointer-events: none;
+    will-change: transform;
+}
+
+.hero-light-a {
+    left: 6%;
+    top: 4%;
+    width: 80%;
+    margin: -14% 0 0 -14%;
+    aspect-ratio: 1;
+    --hl: 179, 190, 216;   /* #B3BED8 */
+    animation: heroDriftA 9s ease-in-out infinite alternate;
+}
+
+.hero-light-b {
+    right: 4%;
+    bottom: -6%;
+    width: 70%;
+    margin: 0 -13% -13% 0;
+    aspect-ratio: 1;
+    --hl: 235, 212, 186;   /* #EBD4BA */
+    animation: heroDriftB 11s ease-in-out infinite alternate;
+}
+
+@keyframes heroDriftA {
+    to {
+        transform: translate(18%, 12%);
+    }
+}
+
+@keyframes heroDriftB {
+    to {
+        transform: translate(-16%, -10%);
+    }
+}
+
+body.dark .hero-light-a {
+    --hl: 46, 52, 70;   /* #2E3446 */
+}
+
+body.dark .hero-light-b {
+    --hl: 61, 52, 42;   /* #3D342A */
+}
+
+.hero-card {
+    background-color: rgba(255, 255, 255, .55);
+    background-image: none;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .9), inset 0 0 0 1px rgba(255, 255, 255, .6),
+        0 18px 40px -22px rgba(0, 0, 0, .35);
+}
+
+body.dark .hero-card {
+    background-color: rgba(44, 44, 46, .55);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .14), inset 0 0 0 1px rgba(255, 255, 255, .08),
+        0 18px 40px -22px rgba(0, 0, 0, .8);
+}
+
+body.battery-saver .hero-light {
+    animation: none;
+}
+
+/* battery saver drops blur too: the card falls back to a solid fill */
+body.battery-saver .hero-card {
+    background-color: var(--card);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+}
+
+/* ---------- THE NAAM CARD: A SLAB OF LIQUID GLASS, IN PLAIN CSS ----------
+   iOS-style glass with no script and no canvas: a few gradients and shadows
+   painted once, so it costs nothing to keep on screen and nothing to scroll.
+   - the body: white, a little stronger at the top, see-through to the page
+   - a soft sheen pooled in the top-left corner, where the light comes from
+   - the rim: a 1px border painted with its own gradient (border-box) —
+     bright at the top-left and bottom-right corners, fading to a faint cool
+     grey along the sides, the way light runs round the edge of real glass
+   - a bright lip just inside the top edge, a soft drop shadow on the page
+   Under the body sits a layer of the page colour, inside the rim only: it
+   stops the rim's gradient (painted under the whole card) showing through
+   the see-through body as grey streaks. On plain paper it looks the same.
+   Declared after the older milky card and its dark and battery-saver fills,
+   so it wins; battery saver still lays its solid fill underneath. */
+.hero-card {
+    border: 1px solid transparent;
+    background:
+        radial-gradient(120% 90% at 0% 0%, rgba(255, 255, 255, .85), rgba(255, 255, 255, 0) 46%) padding-box,
+        linear-gradient(180deg, rgba(255, 255, 255, .74), rgba(255, 255, 255, .42)) padding-box,
+        linear-gradient(var(--bg), var(--bg)) padding-box,
+        linear-gradient(135deg, #fff 0%, rgba(196, 198, 214, .6) 42%, rgba(196, 198, 214, .45) 62%, #fff 100%) border-box;
+    box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, .95),
+        inset 0 -10px 18px -14px rgba(255, 255, 255, .9),
+        0 1px 2px rgba(20, 20, 50, .05),
+        0 18px 40px -24px rgba(20, 20, 50, .28);
+}
+
+body.dark .hero-card {
+    background:
+        radial-gradient(120% 90% at 0% 0%, rgba(255, 255, 255, .07), rgba(255, 255, 255, 0) 46%) padding-box,
+        linear-gradient(180deg, rgba(255, 255, 255, .05), rgba(255, 255, 255, .02)) padding-box,
+        linear-gradient(var(--bg), var(--bg)) padding-box,
+        linear-gradient(135deg, rgba(255, 255, 255, .38) 0%, rgba(255, 255, 255, .07) 42%, rgba(255, 255, 255, .05) 62%, rgba(255, 255, 255, .24) 100%) border-box;
+    box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, .1),
+        0 18px 40px -22px rgba(0, 0, 0, .8);
+}
+
+/* while reminders run the card used to take a hairline border; the glass
+   rim is its border now, so keep it clear */
+.hero-card.live {
+    border-color: transparent;
+}
+
+/* the drifting lights behind the old milky card stay off: on plain paper the
+   glass needs nothing behind it, and they animated forever */
+.hero-light {
+    display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero-light {
+        animation: none;
+    }
+}
+
+.seg {
+    box-shadow: var(--recess);
+}
+
+/* the picked naam and the small picked pills are flat ink, like Start — no
+   top-lit gloss or drop shadow (in dark mode that read as cheap chrome) */
+.naam-btn.active,
+.naam-btn.custom.active,
+.style-row .seg-btn.active,
+.group .seg-mini .seg-thumb {
+    background-image: none;
+    box-shadow: none;
+}
+
+/* ---------- HERO DETAILS ---------- */
+/* countdown: a quiet label and steady digits that don't jiggle as they tick */
+.hero-count b {
+    margin-left: 3px;
+    font-family: var(--font);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: .01em;
+}
+
+.hero-card.live .hero-count {
+    opacity: .7;
+}
+
+/* reminders off, but the daily hours will start them: the card says when,
+   in the slot the countdown uses */
+.hero-card.planned .hero-count {
+    opacity: .7;
+}
+
+.hero-count span {
+    opacity: .75;
+}
+
+/* ---------- REMINDER TILES (Home) ----------
+   Two calm tiles under Start: how often, and Auto start — a small caption, one
+   big value. Each opens its own sheet. Nothing in them competes: same size,
+   same padding, same caption. */
+/* two equal halves, whatever is written in them — a long value gives way
+   inside its tile instead of widening it */
+.remind-tiles {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+}
+
+/* a site without Auto start: the interval takes the row */
+.remind-tiles:has(.day-tile.hide) .remind-tile {
+    grid-column: 1 / -1;
+}
+
+.remind-tile {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    min-width: 0;
+    min-height: 118px;
+    padding: 13px 14px 14px;
+    text-align: left;
+    color: var(--ink);
+    border-radius: 22px;
+    background: var(--card);
+    box-shadow: var(--paper-hi), var(--paper-shadow);
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+    --ps: .97;
+}
+
+.remind-tile:focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 2px;
+}
+
+/* Every tile the same, like a phone's widgets: on top the icon, and on the
+   right what it does (an arrow, a switch); then the label; then the value.
+   Each on its own line that never wraps — so the two line up at any width. */
+.tile-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 26px;
+    margin-bottom: auto;
+}
+
+/* the bell's tile: ink, like Start — the clock's is the dawn */
+.tile-ic {
+    display: grid;
+    place-items: center;
+    width: 26px;
+    height: 26px;
+    flex: none;
+    color: var(--on-ink);
+    border-radius: 8px;
+    background: var(--ink);
+    background-image: var(--ink-grad);
+}
+
+.tile-ic .ic {
+    font-size: 15px;
+    stroke-width: 2.2;
+}
+
+.tile-more {
+    font-size: 16px;
+    color: var(--ink-3);
+}
+
+.tile-cap {
+    margin-top: 12px;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--ink-2);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* "New" as a sticker stuck on the tile's top-left corner, a little askew —
+   in the dawn colours of Auto start's clock, so it reads as that tile's own.
+   Shown on the first two app opens only, gone for good once the tile is
+   tapped (app.js). */
+.day-tile {
+    position: relative;
+}
+
+.new-tag {
+    position: absolute;
+    top: -8px;
+    left: -6px;
+    z-index: 1;
+    padding: 3px 8px 2px;
+    font-size: 9.5px;
+    font-weight: 800;
+    line-height: 1.3;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+    color: #fff;
+    border-radius: var(--r-pill);
+    background: linear-gradient(120deg, #FF9A3C, #FF5E8A 55%, #A04BF2);
+    box-shadow: 0 3px 8px -2px rgba(214, 74, 150, .45);
+    transform: rotate(-8deg);
+    pointer-events: none;
+}
+
+/* the value: one fixed line, so both tiles' labels sit level */
+.tile-val {
+    height: 34px;
+    margin-top: 1px;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+/* the tiles' values in graphite, a step under the ink: still clearly the
+   number to read, but quieter than Start, which stays the one black thing */
+:root {
+    --tile-num: #3a3a3c;
+}
+
+body.dark {
+    --tile-num: #e5e5ea;
+}
+
+.tile-big {
+    display: flex;
+    align-items: baseline;
+    gap: 4px;
+}
+
+.tile-big b {
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: -.03em;
+    font-variant-numeric: tabular-nums;
+    color: var(--tile-num);
+}
+
+.tile-big span {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink-2);
+}
+
+/* Auto start's icon: a living clock at dawn. A sunrise sky drifts behind it —
+   amber into rose into violet — under fine film grain that holds still like a
+   print; the minute hand sweeps, the hour hand creeps after it. While Auto
+   start is on it breathes a soft glow of its own colour.
+   Every moving part is its own layer and only ever moves by transform or
+   opacity, so the GPU does it all and Home never repaints while it plays —
+   animating background-position or box-shadow redrew the tile every frame.
+   All of it rests under battery saver and reduced motion. */
+.day-icon {
+    position: relative;
+    width: 26px;
+    height: 26px;
+    flex: none;
+    color: #fff;
+    border-radius: 8px;
+    box-shadow: inset 0 0 0 .5px rgba(255, 255, 255, .28), 0 3px 8px -3px rgba(214, 74, 150, .55);
+}
+
+/* the glow it breathes while on: a fixed shadow, faded in and out */
+.day-icon::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow: 0 3px 14px -1px rgba(214, 74, 150, .75);
+    opacity: 0;
+}
+
+.day-clip {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    border-radius: inherit;
+}
+
+/* the sky: a gradient larger than the tile, slid diagonally across it */
+.day-sky {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 240%;
+    height: 240%;
+    background: linear-gradient(145deg, #FFB648, #FF6A88 42%, #A04BF2 78%, #5B2BD6);
+    will-change: transform;
+    animation: dawnDrift 9s ease-in-out infinite alternate;
+}
+
+/* grain and a soft light from the top-left, still, over the moving sky */
+.day-clip::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(120% 85% at 28% 12%, rgba(255, 255, 255, .4), rgba(255, 255, 255, 0) 56%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.15' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncR type='linear' slope='2.2' intercept='-.6'/%3E%3CfeFuncG type='linear' slope='2.2' intercept='-.6'/%3E%3CfeFuncB type='linear' slope='2.2' intercept='-.6'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='96' height='96' filter='url(%23g)'/%3E%3C/svg%3E") 0 0 / 48px 48px;
+    mix-blend-mode: overlay;
+}
+
+.day-icon .ic {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    margin: -8.5px 0 0 -8.5px;
+    font-size: 17px;
+    stroke-width: 2.3;
+}
+
+@keyframes dawnDrift {
+    to {
+        transform: translate(-58.333%, -58.333%);
+    }
+}
+
+/* each hand is a whole svg, turned about its centre */
+.day-hand {
+    transform-origin: 50% 50%;
+    will-change: transform;
+    animation: handTurn 8s linear infinite;
+}
+
+/* the hour hand: twelve times slower, starting from ten o'clock */
+.day-hand-h {
+    animation-duration: 96s;
+    animation-delay: -80s;
+}
+
+@keyframes handTurn {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.day-tile.on .day-icon::before {
+    animation: dawnBreath 3.2s ease-in-out infinite;
+}
+
+@keyframes dawnBreath {
+    50% {
+        opacity: 1;
+    }
+}
+
+body.battery-saver .day-sky,
+body.battery-saver .day-hand,
+body.battery-saver .day-icon::before {
+    animation: none;
+}
+
+/* Auto start's hours: quiet while it's off, ink once it's on — set on the
+   same baseline as the big number beside it */
+.tile-hours {
+    display: block;
+    padding-top: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 20px;
+    letter-spacing: -.01em;
+    font-variant-numeric: tabular-nums;
+    text-overflow: ellipsis;
+    color: var(--ink-3);
+    transition: color .25s var(--ios);
+}
+
+.day-tile.on .tile-hours {
+    color: var(--tile-num);
+}
+
+/* the switch in a tile's corner: the app's own, two-thirds the size, with a
+   finger-sized reach round it */
+.toggle.toggle-mini {
+    width: 34px;
+    height: 20px;
+}
+
+.toggle-mini::before {
+    content: '';
+    position: absolute;
+    inset: -12px -10px;
+}
+
+.toggle-mini .track::after {
+    width: 16px;
+    height: 16px;
+}
+
+.toggle-mini input:checked+.track::after {
+    transform: translateX(14px);
+}
+
+.toggle-mini.pressed .track::after {
+    width: 20px;
+}
+
+.toggle-mini.pressed input:checked+.track::after {
+    transform: translateX(10px);
+}
+
+/* ---------- REMIND EVERY (popup) ----------
+   Not a bottom sheet: a card that grows out of the Home tile into the middle
+   of the screen (app.js sets --ox/--oy to the tile's offset from centre).
+   The interval big, what it means in a day, the usual five on a sliding ink
+   pill, Custom time beneath. Closing shrinks it back toward the tile. */
+.modal.pop .modal-backdrop {
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+}
+
+body.battery-saver .modal.pop .modal-backdrop {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+}
+
+.modal.pop .modal-content {
+    left: 50%;
+    top: 50%;
+    right: auto;
+    bottom: auto;
+    width: min(340px, calc(100vw - 40px));
+    max-height: calc(100vh - 80px);
+    gap: 0;
+    padding: 18px 18px 14px;
+    background: var(--card);
+    border-radius: 30px;
+    box-shadow: 0 40px 80px -24px rgba(0, 0, 0, .5);
+    opacity: 0;
+    transform: translate(-50%, -50%) translate(var(--ox, 0), var(--oy, 0)) scale(.4);
+    transition: transform .3s var(--ios), opacity .22s var(--ios) .05s;
+}
+
+.modal.pop.show .modal-content {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+    transition: transform .5s cubic-bezier(.3, 1.15, .5, 1), opacity .2s var(--ios);
+}
+
+/* ---------- INFO POP-UPS ----------
+   Feedback, About, Fix reminders, Privacy and Terms: minimal centred cards.
+   Ink, grey and white only (no colour), hairlines, one ink pill, a small
+   close button. They grow out of the row tapped (app.js openInfoPop). */
+.modal.pop .info-pop {
+    width: min(350px, calc(100vw - 36px));
+    max-height: calc(100vh - 64px);
+    overflow-y: auto;
+    padding: 24px 20px 18px;
+    border-radius: 30px;
+}
+
+.info-pop .ip-x {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    width: 30px;
+    height: 30px;
+    display: grid;
+    place-items: center;
+    font-size: 15px;
+    color: var(--ink-2);
+    background: rgba(118, 118, 128, .12);
+    border-radius: 50%;
+}
+
+.info-pop .ip-kicker {
+    margin-right: 40px;
+    font-size: 11.5px;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--ink-3);
+}
+
+.info-pop .ip-title {
+    margin: 2px 40px 0 0;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -.025em;
+    line-height: 1.2;
+    color: var(--ink);
+}
+
+.info-pop .ip-sub {
+    margin-top: 6px;
+    font-size: 14.5px;
+    line-height: 1.45;
+    color: var(--ink-2);
+}
+
+.info-pop .ip-list {
+    margin-top: 14px;
+    list-style: none;
+    border-top: 1px solid var(--line);
+}
+
+.info-pop .ip-list li {
+    position: relative;
+    padding: 11px 0 11px 17px;
+    font-size: 14.5px;
+    line-height: 1.45;
+    color: var(--ink);
+    border-bottom: 1px solid var(--line);
+}
+
+.info-pop .ip-list li:last-child {
+    border-bottom: 0;
+}
+
+.info-pop .ip-list li::before {
+    content: '';
+    position: absolute;
+    left: 2px;
+    top: 19px;
+    width: 5px;
+    height: 5px;
+    background: var(--ink);
+    border-radius: 50%;
+}
+
+.info-pop .ip-foot {
+    margin-top: 12px;
+    font-size: 12.5px;
+    text-align: center;
+    color: var(--ink-3);
+}
+
+.info-pop .cta {
+    flex: none;
+    height: 50px;
+    margin-top: 16px;
+}
+
+/* Feedback: soft grey fields on the white card */
+.info-pop #feedbackForm {
+    gap: 12px;
+    margin-top: 16px;
+}
+
+.info-pop textarea,
+.info-pop input[type=tel] {
+    padding: 13px 14px;
+    font-size: 15.5px;
+    background: rgba(118, 118, 128, .1);
+    border: 0;
+    border-radius: 16px;
+    box-shadow: inset 0 0 0 1.5px transparent;
+    transition: box-shadow .2s;
+}
+
+.info-pop textarea {
+    resize: none;
+}
+
+.info-pop textarea:focus,
+.info-pop input[type=tel]:focus {
+    box-shadow: inset 0 0 0 1.5px var(--ink);
+}
+
+.info-pop .field {
+    gap: 6px;
+}
+
+.info-pop .field label {
+    padding-left: 2px;
+    font-size: 12.5px;
+    font-weight: 500;
+}
+
+.info-pop #feedbackForm .cta {
+    margin-top: 4px;
+}
+
+/* About: centred, the holo app icon is the only colour */
+.info-pop.about-sheet {
+    display: flex;
+    align-items: center;
+    padding-top: 28px;
+}
+
+.info-pop .about-icon {
+    margin: 0 0 12px;
+}
+
+.info-pop .about-tag {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--ink-2);
+}
+
+.info-pop .about-text {
+    margin: 14px 0 0;
+    font-family: inherit;
+    font-size: 15px;
+    opacity: 1;
+    color: var(--ink);
+}
+
+.info-pop .about-note {
+    margin: 10px 0 0;
+    font-family: inherit;
+    font-size: 13.5px;
+}
+
+.info-pop .ip-foot:last-child {
+    margin-top: 18px;
+}
+
+/* Fix reminders: the steps as a quiet list, numbers in outlined circles,
+   a done step a filled ink circle with a tick */
+.info-pop .keep-warn {
+    margin-top: 12px;
+    padding: 12px 14px;
+    font-family: inherit;
+    font-size: 14px;
+    background: rgba(118, 118, 128, .1);
+    border-radius: 16px;
+}
+
+.info-pop .keep-intro {
+    font-family: inherit;
+}
+
+.info-pop .keep-steps {
+    gap: 0;
+    margin-top: 10px;
+}
+
+.info-pop .keep-step,
+.info-pop .keep-step.next {
+    gap: 12px;
+    padding: 13px 0;
+    background: none;
+    border-radius: 0;
+    box-shadow: none;
+    border-bottom: 1px solid var(--line);
+}
+
+.info-pop .keep-step:last-child {
+    border-bottom: 0;
+}
+
+.info-pop .keep-num,
+.info-pop .keep-step.next .keep-num {
+    width: 26px;
+    height: 26px;
+    font-size: 12.5px;
+    color: var(--ink);
+    background: none;
+    box-shadow: inset 0 0 0 1.5px var(--ink);
+}
+
+.info-pop .keep-step.done .keep-num {
+    color: var(--on-ink);
+    background: var(--ink);
+    box-shadow: none;
+}
+
+.info-pop .keep-t {
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.info-pop .keep-s {
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.info-pop .keep-step.done .keep-t {
+    color: var(--ink-3);
+    text-decoration: line-through;
+    text-decoration-thickness: 1px;
+}
+
+.info-pop .keep-act {
+    height: 32px;
+    padding: 0 14px;
+    font-family: inherit;
+    font-size: 13.5px;
+}
+
+.info-pop .keep-hint {
+    font-family: inherit;
+    font-size: 12.5px;
+    color: var(--ink-2);
+}
+
+.info-pop .keep-art .ic {
+    color: var(--ink);
+}
+
+.info-pop .wl-later {
+    flex: none;
+    height: 40px;
+    margin-top: 4px;
+}
+
+.info-pop .keep-more {
+    align-self: center;
+    margin-top: 2px;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.pop-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.pop-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink-2);
+}
+
+.pop-ic {
+    width: 26px;
+    height: 26px;
+    display: grid;
+    place-items: center;
+    font-size: 14px;
+    color: var(--on-ink);
+    background: var(--ink);
+    border-radius: 8px;
+}
+
+/* the number rolls up or down to the new value (app.js renderIntervalBig) */
+.pop-big {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    height: 70px;
+    margin-top: 14px;
+    overflow: hidden;
+}
+
+.pop-roll {
+    position: relative;
+    min-width: 2.2ch;
+    height: 70px;
+    font-size: 66px;
+    font-weight: 800;
+    letter-spacing: -.045em;
+    line-height: 70px;
+    font-variant-numeric: tabular-nums;
+    color: var(--ink);
+}
+
+.pop-roll span {
+    position: absolute;
+    right: 0;
+    top: 0;
+    transition: transform .45s cubic-bezier(.3, 1.1, .5, 1), opacity .3s var(--ios);
+}
+
+.pop-big i {
+    margin-left: 6px;
+    font-style: normal;
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--ink-2);
+}
+
+.pop-per {
+    margin: 4px 0 18px;
+    font-family: var(--font-dev);
+    font-size: 14px;
+    font-weight: 500;
+    text-align: center;
+    color: var(--ink-2);
+    transition: opacity .16s var(--ios);
+}
+
+.pop-per.fade {
+    opacity: 0;
+}
+
+/* the usual five: the shared sliding thumb, in ink */
+.seg.interval-seg {
+    box-shadow: none;
+}
+
+.interval-seg .seg-btn {
+    height: 44px;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--ink);
+    --ps: .9;
+}
+
+.seg.has-thumb.interval-seg .seg-btn.active {
+    color: var(--on-ink);
+}
+
+.interval-seg .seg-thumb {
+    background: var(--ink);
+    background-image: var(--ink-grad);
+    box-shadow: var(--ink-shadow);
+}
+
+/* Custom beside Apply: picking previews, Apply saves */
+.pop-actions {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.pop-custom {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    height: 50px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink);
+    background: var(--bg-2);
+    border-radius: var(--r-pill);
+    transition: color .2s var(--ios), background-color .2s var(--ios);
+    --ps: .95;
+}
+
+.pop-custom .ic {
+    font-size: 15px;
+    stroke-width: 2.2;
+    transition: rotate .3s var(--ios);
+}
+
+/* open: the plus turns into a cross, like a toggle */
+.pop-custom.active .ic {
+    rotate: 45deg;
+}
+
+.cta.pop-apply {
+    height: 50px;
+    font-size: 15px;
+}
+
+.modal.pop .custom-input {
+    margin-top: 12px;
+}
+
+/* The sheet. Starts / Stops is one segmented switch, like the app's others:
+   the time being set sits raised, the other sunk in the track. */
+.day-times {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4px;
+    padding: 4px;
+    border-radius: 20px;
+    background: var(--bg-2);
+    box-shadow: var(--recess);
+}
+
+.day-time {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1px;
+    padding: 9px 10px 8px;
+    color: var(--ink-2);
+    border-radius: 16px;
+    transition: background-color .25s var(--ios), box-shadow .25s var(--ios), color .25s var(--ios);
+    --ps: .96;
+}
+
+.day-time.active {
+    color: var(--ink);
+    background: var(--card);
+    box-shadow: var(--paper-hi), var(--paper-shadow);
+}
+
+.day-time-cap {
+    font-size: 11.5px;
+    font-weight: 600;
+    letter-spacing: .02em;
+    color: var(--ink-3);
+}
+
+.day-time.active .day-time-cap {
+    color: var(--ink-2);
+}
+
+.day-time-val {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -.02em;
+    font-variant-numeric: tabular-nums;
+}
+
+/* The wheel: three drums recessed into the sheet, the picked row on a raised
+   band across the middle. WheelColumn moves every row itself — round the drum
+   (translate, foreshortened, fading) — so a column is just a clipped stage
+   that takes the drag. */
+.wheel {
+    --row: 40px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    gap: 2px;
+    height: calc(var(--row) * 5);
+    border-radius: 22px;
+    background: var(--bg-2);
+    box-shadow: var(--recess);
+    overflow: hidden;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.wheel-band {
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    top: calc(50% - var(--row) / 2);
+    height: var(--row);
+    border-radius: 13px;
+    background: var(--card);
+    box-shadow: var(--paper-hi), var(--paper-shadow);
+    pointer-events: none;
+}
+
+.wheel-col {
+    position: relative;
+    z-index: 1;
+    width: 64px;
+    height: 100%;
+    overflow: hidden;
+    touch-action: none;
+    cursor: grab;
+    outline: none;
+}
+
+.wheel-col:active {
+    cursor: grabbing;
+}
+
+.wheel-item {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    height: var(--row);
+    margin-top: calc(var(--row) / -2);
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+    color: var(--ink-3);
+    pointer-events: none;
+    will-change: transform, opacity;
+}
+
+.wheel-item.on {
+    color: var(--ink);
+    font-weight: 700;
+}
+
+.wheel-colon {
+    position: relative;
+    z-index: 1;
+    align-self: center;
+    margin-top: -3px;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--ink);
+}
+
+.wheel-ampm {
+    width: 58px;
+}
+
+.wheel-ampm .wheel-item {
+    font-size: 16px;
+    letter-spacing: .02em;
+}
+
+.day-plan-note {
+    font-family: var(--font-dev);
+    font-size: 13px;
+    font-weight: 500;
+    text-align: center;
+    color: var(--ink-2);
+}
+
+/* Rate sheet: the Menu's gold star, larger, over one line and two buttons */
+.rate-sheet .rate-mark {
+    width: 56px;
+    height: 56px;
+    margin: 6px auto 14px;
+    font-size: 28px;
+    border-radius: 17px;
+}
+
+.rate-sheet .rate-mark .ic-fill {
+    font-size: 28px;
+}
+
+.rate-sheet .modal-desc {
+    text-align: center;
+}
+
+.rate-later {
+    width: 100%;
+    margin-top: 6px;
+    padding: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink-2);
+    --ps: .96;
+}
+
+.day-plan-off {
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--red);
+    --ps: .96;
+}
+
+/* the progress line is the mala's gold, brightening as it nears the reminder */
+.hero-progress i {
+    background: linear-gradient(90deg, var(--rim-1), var(--body-2) 55%, var(--body-1));
+}
+
+/* ---------- COUNTER DETAILS ---------- */
+/* On the cream page the gold stands on its own — a glow there only blurred
+   its edge. On the dark ground it gives off a soft warm light. */
+body.dark .mala-gold {
+    filter: drop-shadow(0 0 8px rgba(240, 190, 80, .32));
+}
+
+body.battery-saver .mala-gold {
+    filter: none;
+}
+
+#counterNaam {
+    display: inline-block;
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+#counterNaam.swap {
+    animation: naamSwap .4s var(--out);
+}
+
+/* today / malas: editorial caps over steady figures */
+.cell-cap {
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+}
+
+.cell-val {
+    font-size: 27px;
+}
+
+/* naam dropdown: frosted, left-aligned, the chosen one ticked in ink */
+.counter-dropdown {
+    background: var(--card);
+    background: color-mix(in srgb, var(--card) 86%, transparent);
+    -webkit-backdrop-filter: blur(18px) saturate(1.4);
+    backdrop-filter: blur(18px) saturate(1.4);
+    border-radius: 22px;
+    box-shadow: 0 26px 50px -22px rgba(40, 25, 5, .38), 0 2px 6px rgba(40, 25, 5, .06);
+}
+
+.dd-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 12px 14px;
+    text-align: left;
+}
+
+.dd-item.active {
+    font-weight: 600;
+}
+
+.dd-item.active::after {
+    content: '';
+    width: 18px;
+    height: 18px;
+    flex: none;
+    background: var(--ink);
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5.2 12.6 4.4 4.3 9.2-9.6'/%3E%3C/svg%3E") center / contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5.2 12.6 4.4 4.3 9.2-9.6'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.dd-item.dd-add {
+    justify-content: center;
+    gap: 7px;
+    margin-top: 4px;
+    padding-top: 13px;
+}
+
+/* Opening: the list unfolds from the chip on a spring and the naams arrive
+   one after another, top to bottom (app.js sets --i). Closing folds it back
+   up toward the chip before it's hidden. */
+.counter-dropdown {
+    transform-origin: 50% 0;
+    animation: ddIn .38s cubic-bezier(.3, 1.15, .5, 1);
+}
+
+@keyframes ddIn {
+    from {
+        opacity: 0;
+        transform: translateX(-50%) translateY(-10px) scale(.9);
+    }
+}
+
+.counter-dropdown .dd-item {
+    animation: ddItemIn .32s var(--out) both;
+    animation-delay: calc(var(--i, 0) * 30ms + 50ms);
+}
+
+@keyframes ddItemIn {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+}
+
+.counter-dropdown.closing {
+    animation: ddOut .18s var(--ios) forwards;
+    pointer-events: none;
+}
+
+@keyframes ddOut {
+    to {
+        opacity: 0;
+        transform: translateX(-50%) translateY(-8px) scale(.94);
+    }
+}
+
+body.battery-saver .counter-dropdown .dd-item {
+    animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .counter-dropdown .dd-item {
+        animation: none;
+    }
+}
+
+.dd-item.dd-add::before {
+    content: '';
+    width: 15px;
+    height: 15px;
+    background: currentColor;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E") center / contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* ---------- PRESS ---------- */
+/* app.js bindPress() adds .pressed the instant a finger lands and swaps it for
+   .released when it lifts. Each component sets only its depth (--ps); the
+   motion is shared, so every tap in the app feels like the same material.
+   `scale` (not transform) so it never fights a component's own transform. */
+.pressed {
+    scale: var(--ps, .96);
+    transition: scale .1s var(--press), background-color .12s var(--ios), color .12s var(--ios),
+        box-shadow .14s var(--ios), border-color .12s var(--ios), opacity .12s var(--ios);
+}
+
+.released {
+    transition: scale .55s var(--release), background-color .32s var(--ios), color .32s var(--ios),
+        box-shadow .4s var(--ios), border-color .32s var(--ios), opacity .3s var(--ios);
+}
+
+/* Naam tiles are big, so the shared spring made them wobble after a tap.
+   They sink shallow, take a soft highlight under the finger, and settle back
+   with only a hint of give. */
+.naam-btn.pressed:not(.active) {
+    background-color: var(--bg-2);
+}
+
+.naam-btn.released {
+    transition: scale .38s cubic-bezier(.2, 1.08, .4, 1), background-color .25s var(--ios),
+        color .25s var(--ios), box-shadow .3s var(--ios);
+}
+
+/* text buttons dim a touch as they sink — there's no fill to show the press */
+.wl-later.pressed,
+.keep-more.pressed {
+    opacity: .55;
+}
+
+/* ---------- CTA MATERIAL ---------- */
+/* The primary pill is flat iOS ink — no top-lit gloss, no edge highlight, no
+   drop shadow. With them it read as a raised, shiny object among flat cards.
+   The press is felt through the shared scale (PRESS below). Flat variants
+   (secondary, stop) are cards. */
+.cta {
+    background-image: none;
+    box-shadow: none;
+}
+
+.cta.secondary,
+.cta.stop {
+    background-image: none;
+}
+
+/* the dark mode gloss is for the white Start pill only — on Stop, the grey
+   secondary pills and the setup sheet's waiting Start it read as cheap chrome.
+   They stay flat cards, like in light mode. */
+body.dark .cta.secondary,
+body.dark .cta.setup-start:not(.ready) {
+    background-image: none;
+    box-shadow: var(--paper-hi), var(--paper-shadow);
+}
+
+body.dark .cta.stop {
+    background-image: none;
+    box-shadow: none;
+}
+
+.cta.secondary {
+    box-shadow: none;
+}
+
+/* Stop is a flat grey pill; pressed, the grey sinks a shade under the finger */
+.cta.stop.pressed {
+    filter: brightness(.93);
+}
+
+/* waiting on Android's dialogs after Start: a slow sheen, taps ignored */
+.cta.busy {
+    pointer-events: none;
+}
+
+.cta.busy::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(100deg, transparent 20%, rgba(255, 255, 255, .26) 50%, transparent 80%);
+    transform: translateX(-100%);
+    animation: ctaWave 1.2s var(--ios) infinite;
+}
+
+body.dark .cta.busy::after {
+    background: linear-gradient(100deg, transparent 20%, rgba(0, 0, 0, .09) 50%, transparent 80%);
+}
+
+/* ---------- SEGMENTED: SLIDING THUMB ---------- */
+/* app.js initSegThumbs() adds one pill per control that glides to the active
+   option; the buttons themselves go transparent and just change ink. */
+.seg.has-thumb {
+    position: relative;
+    isolation: isolate;
+}
+
+.seg-thumb {
+    position: absolute;
+    top: 4px;
+    bottom: 4px;
+    left: 0;
+    z-index: -1;
+    border-radius: var(--r-pill);
+    background: var(--thumb);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .14), 0 0 0 .5px rgba(0, 0, 0, .04);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform .42s cubic-bezier(.3, 1.18, .5, 1), width .42s cubic-bezier(.3, 1.18, .5, 1),
+        opacity .2s var(--ios), scale .5s var(--release);
+}
+
+.seg-mini .seg-thumb {
+    top: 3px;
+    bottom: 3px;
+}
+
+.group .seg-mini .seg-thumb {
+    background: var(--ink);
+    background-image: var(--ink-grad);
+    box-shadow: var(--ink-shadow);
+}
+
+body.dark .seg-thumb {
+    box-shadow: none;
+}
+
+.seg.has-thumb .seg-btn.active,
+.group .seg.has-thumb .seg-btn.active {
+    background: transparent;
+    box-shadow: none;
+}
+
+/* holding the selected option presses the pill with it */
+.seg:has(.seg-btn.active.pressed) .seg-thumb {
+    scale: .93;
+    transition: transform .42s cubic-bezier(.3, 1.18, .5, 1), width .42s cubic-bezier(.3, 1.18, .5, 1),
+        opacity .2s var(--ios), scale .1s var(--press);
+}
+
+/* ---------- TAB BAR: FLOATING GLASS ---------- */
+/* A capsule of frosted glass that floats above the page — content scrolls on
+   under it, softly blurred — instead of a flat strip nailed to the bottom.
+   The current tab sits in an ink pill (the Start button's material) that
+   slides and stretches to the tab you pick: app.js initNavThumb(). */
+.nav {
+    left: 14px;
+    right: 14px;
+    bottom: calc(var(--safe-b) + 12px);
+    height: 64px;
+    gap: 2px;
+    padding: 6px;
+    border-top: none;
+    border-radius: 26px;
+    /* solid: a live backdrop blur under the tab bar was redrawn on every frame
+       the page animates (the hero lights, the Start glint) — always, on Home */
+    background: var(--card);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .6), 0 0 0 1px rgba(0, 0, 0, .07),
+        0 18px 36px -16px rgba(0, 0, 0, .42), 0 3px 8px rgba(0, 0, 0, .06);
+}
+
+body.dark .nav {
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .07), 0 0 0 1px rgba(0, 0, 0, .55),
+        0 20px 40px -16px rgba(0, 0, 0, .85);
+}
+
+.nav-btn {
+    position: relative;
+    z-index: 1;
+    gap: 2px;
+    border-radius: 20px;
+    font-size: 10.5px;
+    transition: color .3s var(--ios);
+}
+
+.nav-ic {
+    height: 28px;
+}
+
+.nav.has-thumb .nav-ic::before {
+    display: none;
+}
+
+/* on the ink pill the current tab reads in the pill's own light ink */
+.nav.has-thumb .nav-btn.active {
+    color: var(--on-ink);
+}
+
+.nav-thumb {
+    position: absolute;
+    z-index: 0;
+    border-radius: 20px;
+    background: var(--ink);
+    background-image: var(--ink-grad);
+    box-shadow: var(--ink-shadow);
+    pointer-events: none;
+    transition-property: left, right, scale;
+    transition-duration: .48s, .48s, .5s;
+    transition-timing-function: cubic-bezier(.3, 1.18, .5, 1), cubic-bezier(.3, 1.18, .5, 1), var(--release);
+}
+
+/* holding the current tab presses the pill with it */
+.nav:has(.nav-btn.active.pressed) .nav-thumb {
+    scale: .94;
+    transition-duration: .48s, .48s, .1s;
+    transition-timing-function: cubic-bezier(.3, 1.18, .5, 1), cubic-bezier(.3, 1.18, .5, 1), var(--press);
+}
+
+/* ---------- TOGGLE: SQUISH ---------- */
+/* the knob stretches toward the side it's about to travel while held */
+.toggle {
+    --ps: 1;
+}
+
+.track::after {
+    transition: transform .34s var(--release), width .22s var(--ios), background .3s var(--ios);
+}
+
+.toggle.pressed .track::after {
+    width: 33px;
+}
+
+.toggle.pressed input:checked+.track::after {
+    transform: translateX(14px);
+}
+
+/* ---------- TOAST: LIGHT GLASS ---------- */
+/* Frosted white (frosted dark grey in dark mode) with the message in ink. An
+   icon sits in a small round badge: a done thing in the switches' green, a
+   warning in red, anything else in ink — app.js toast(msg, icon). */
+.toast.has-ic,
+.toast.warn {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding-left: 12px;
+    text-align: left;
+}
+
+.toast-badge {
+    flex: none;
+    width: 22px;
+    height: 22px;
+    display: grid;
+    place-items: center;
+    color: var(--on-ink);
+    background: var(--ink);
+    border-radius: 50%;
+}
+
+.toast-badge.ok {
+    color: #fff;
+    background: var(--green);
+}
+
+.toast-badge.bad {
+    color: #fff;
+    background: var(--red);
+}
+
+.toast-ic {
+    font-size: 13px;
+    stroke-width: 2.6;
+}
+
+.toast {
+    font-weight: 600;
+    color: var(--ink);
+    background: rgba(255, 255, 255, .86);
+    -webkit-backdrop-filter: blur(18px) saturate(1.6);
+    backdrop-filter: blur(18px) saturate(1.6);
+    box-shadow: 0 0 0 .5px rgba(0, 0, 0, .06), 0 12px 28px -12px rgba(0, 0, 0, .35);
+    transform: translate(-50%, 18px) scale(.92);
+    transition: opacity .28s var(--ios), transform .55s var(--release);
+}
+
+body.dark .toast {
+    background: rgba(44, 44, 46, .86);
+    box-shadow: 0 0 0 .5px rgba(255, 255, 255, .08), 0 12px 28px -12px rgba(0, 0, 0, .7);
+}
+
+/* ---------- BATTERY SAVER / REDUCED MOTION ---------- */
+body.battery-saver .chart-line.draw {
+    animation: bootUp .6s var(--out) 1.7s both !important;
+}
+
+body.battery-saver * {
+    box-shadow: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+/* ---------- SMALL SCREENS ---------- */
+@media (max-width: 350px) {
+    .naam-btn {
+        font-size: 17px;
+        min-height: 58px;
+    }
+
+    .big-title {
+        font-size: 28px;
+    }
+}
+
+/* ============ FIRST RUN ============ */
+/* The intro: one full-screen page on the grainy dawn — a little phone, the
+   naam rising over it on a loop the way a reminder does — then Continue. */
+.intro {
+    position: fixed;
+    inset: 0;
+    z-index: 600;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+    background: #D9577A;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .4s var(--ios), visibility 0s .4s;
+}
+
+.intro.show {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity .4s var(--ios);
+}
+
+/* Hidden, the intro is only invisible, not gone — its loops (a 180% sky layer
+   held on the GPU, a blurred naam pill) kept running behind every screen for
+   the life of the app. Paused where they are while it's away, so the fade-out
+   doesn't jump, and the sky's GPU layer let go. */
+.intro:not(.show) :is(.intro-sky, .intro-pop) {
+    animation-play-state: paused;
+    will-change: auto;
+}
+
+.intro-sky {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 180%;
+    height: 180%;
+    background:
+        radial-gradient(40% 35% at 25% 25%, #FFC76A, transparent 70%),
+        radial-gradient(45% 40% at 70% 40%, #FF6F8E, transparent 70%),
+        radial-gradient(50% 45% at 40% 75%, #8E45E8, transparent 72%),
+        #D9577A;
+    will-change: transform;
+    animation: introDrift 12s ease-in-out infinite alternate;
+}
+
+@keyframes introDrift {
+    to {
+        transform: translate(-30%, -25%);
+    }
+}
+
+/* the same still film grain as Auto start's icon */
+.intro-grain {
+    position: absolute;
+    inset: 0;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.15' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3CfeComponentTransfer%3E%3CfeFuncR type='linear' slope='2.2' intercept='-.6'/%3E%3CfeFuncG type='linear' slope='2.2' intercept='-.6'/%3E%3CfeFuncB type='linear' slope='2.2' intercept='-.6'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3Crect width='96' height='96' filter='url(%23g)'/%3E%3C/svg%3E") 0 0 / 48px 48px;
+    mix-blend-mode: overlay;
+    opacity: .4;
+    pointer-events: none;
+}
+
+.intro-art {
+    position: relative;
+    flex: 1;
+    min-height: 260px;
+    display: grid;
+    place-items: center;
+    padding-top: var(--safe-t);
+}
+
+/* "any app": a small light phone screen with a few lines of content */
+.intro-phone {
+    position: relative;
+    width: 190px;
+    height: 280px;
+    border-radius: 34px;
+    background: rgba(255, 255, 255, .92);
+    box-shadow: 0 30px 60px -20px rgba(60, 10, 40, .55);
+}
+
+.intro-phone i,
+.intro-phone b {
+    position: absolute;
+    left: 16px;
+    right: 16px;
+    height: 10px;
+    border-radius: 6px;
+    background: #ECECF0;
+}
+
+.intro-phone i:nth-child(1) { top: 22px; }
+.intro-phone i:nth-child(2) { top: 40px; right: 70px; }
+.intro-phone b { top: 64px; height: 96px; border-radius: 16px; background: #F2F2F7; }
+.intro-phone i:nth-child(4) { top: 176px; }
+.intro-phone i:nth-child(5) { top: 194px; right: 46px; }
+.intro-phone i:nth-child(6) { top: 212px; right: 80px; }
+
+/* the naam rises over it, stays, and fades — a reminder, on a loop */
+.intro-pop {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    padding: 12px 26px;
+    font-family: var(--font-naam);
+    font-size: 38px;
+    line-height: 1.1;
+    white-space: nowrap;
+    color: #fff;
+    background: rgba(0, 0, 0, .78);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border-radius: 24px;
+    animation: introPop 3.6s ease-in-out infinite;
+}
+
+@keyframes introPop {
+    0%, 12% { opacity: 0; transform: translate(-50%, -30%) scale(.92); }
+    20%, 78% { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+    88%, 100% { opacity: 0; transform: translate(-50%, -56%) scale(.98); }
+}
+
+.intro-copy {
+    position: relative;
+    padding: 0 28px;
+    text-align: center;
+}
+
+.intro-copy h1 {
+    font-size: 30px;
+    font-weight: 800;
+    line-height: 1.12;
+    letter-spacing: -.04em;
+}
+
+.intro-copy p {
+    margin-top: 10px;
+    font-family: var(--font-dev);
+    font-size: 16px;
+    font-weight: 500;
+    opacity: .92;
+}
+
+.intro-foot {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 26px 22px calc(18px + var(--safe-b));
+}
+
+.intro-next {
+    height: 54px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #000;
+    background: #fff;
+    border-radius: var(--r-pill);
+    box-shadow: 0 14px 30px -14px rgba(60, 10, 40, .6);
+    --ps: .965;
+}
+
+.intro-skip {
+    height: 42px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #fff;
+    opacity: .7;
+}
+
+body.battery-saver .intro-sky,
+body.battery-saver .intro-pop {
+    animation: none;
+}
+
+body.battery-saver .intro-pop {
+    transform: translate(-50%, -50%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .intro-sky,
+    .intro-pop {
+        animation: none;
+    }
+
+    .intro-pop {
+        transform: translate(-50%, -50%);
+    }
+}
+
+/* The tour: the page dims round one lit control (a box-shadow of the light
+   itself), the light glides from step to step, and a black card sits under
+   or over it. Above the tab bar, under sheets — so "Add your own", opened from
+   the lit naam step, comes up over it. */
+.coach-block {
+    position: fixed;
+    inset: 0;
+    z-index: 400;
+}
+
+.coach-spot {
+    position: fixed;
+    z-index: 401;
+    pointer-events: none;
+    box-shadow: 0 0 0 9999px rgba(0, 0, 0, .62);
+    transition: opacity .25s var(--ios);
+}
+
+.coach-spot.gliding {
+    transition: left .55s var(--out), top .55s var(--out), width .55s var(--out),
+        height .55s var(--out), border-radius .55s var(--out), opacity .25s var(--ios);
+}
+
+.coach {
+    position: fixed;
+    left: 14px;
+    right: 14px;
+    z-index: 402;
+    padding: 16px 16px 14px;
+    color: #fff;
+    background: #1C1C1E;
+    border-radius: 22px;
+    box-shadow: 0 24px 50px -20px rgba(0, 0, 0, .7), inset 0 0 0 .5px rgba(255, 255, 255, .08);
+    transition: top .5s var(--out), opacity .25s var(--ios);
+}
+
+.coach-block.out,
+.coach-spot.out,
+.coach.out {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.coach.swap h2,
+.coach.swap p {
+    animation: coachIn .35s var(--out) both;
+}
+
+@keyframes coachIn {
+    from {
+        opacity: 0;
+        transform: translateY(6px);
+    }
+}
+
+.coach-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.coach-progress {
+    display: flex;
+    gap: 4px;
+}
+
+.coach-progress i {
+    width: 16px;
+    height: 3px;
+    border-radius: 3px;
+    background: rgba(255, 255, 255, .22);
+    transition: background .3s var(--ios);
+}
+
+.coach-progress i.on {
+    background: #fff;
+}
+
+.coach-skip {
+    font-size: 13px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, .55);
+}
+
+.coach h2 {
+    margin-top: 12px;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: -.02em;
+}
+
+.coach p {
+    margin-top: 4px;
+    font-family: var(--font-dev);
+    font-size: 14px;
+    line-height: 1.4;
+    color: rgba(255, 255, 255, .72);
+}
+
+.coach-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px;
+}
+
+.coach-back {
+    height: 36px;
+    font-size: 14px;
+    font-weight: 600;
+    color: rgba(255, 255, 255, .6);
+}
+
+.coach-next {
+    height: 38px;
+    padding: 0 20px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #000;
+    background: #fff;
+    border-radius: var(--r-pill);
+    --ps: .94;
+}
+
+.coach-back.off,
+.coach-skip.off {
+    visibility: hidden;
+}
+
+/* The setup sheet: what Start still needs, one row each. A row ticks green
+   when it's allowed; the next one waiting is marked; Start fills in when the
+   list is done. Auto start opens it over its own sheet, so it sits a layer up. */
+#setupSheet {
+    z-index: 510;
+}
+
+.setup-row .setup-state {
+    flex: none;
+    min-width: 64px;
+    height: 32px;
+    padding: 0 14px;
+    display: grid;
+    place-items: center;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ink);
+    background: var(--bg-2);
+    border-radius: var(--r-pill);
+    transition: background .25s var(--ios), color .25s var(--ios);
+}
+
+.setup-row.next .setup-state {
+    color: var(--on-ink);
+    background: var(--ink);
+}
+
+.setup-row.done .setup-state {
+    min-width: 32px;
+    width: 32px;
+    padding: 0;
+    color: #fff;
+    background: var(--green);
+}
+
+.setup-row.done .setup-state .ic {
+    font-size: 17px;
+    stroke-width: 2.6;
+}
+
+.setup-row.nudge {
+    animation: setupNudge .45s var(--ios);
+}
+
+@keyframes setupNudge {
+    20%, 60% { transform: translateX(-5px); }
+    40%, 80% { transform: translateX(5px); }
+}
+
+/* Start stays grey until the list is done */
+.cta.setup-start {
+    margin-top: 6px;
+    color: var(--ink-2);
+    background: var(--bg-2);
+    background-image: none;
+    box-shadow: none;
+}
+
+.cta.setup-start.ready {
+    color: var(--on-ink);
+    background: var(--ink);
+}
+
+/* ======================================================================
+   HOME: FOCUS
+   Home is the naam and Start. The naam sits alone in the middle of the page
+   (no card) with a small "Change naam" pill under it; tapping either opens
+   all the naams in a sheet (app.js openNaamSheet). The two tiles
+   and Start sit at the bottom, by the thumb, and the naam takes whatever
+   height is left — so Home always fits one screen without any measuring.
+   Declared last, under #homePage, so it wins over the older hero rules.
+   ====================================================================== */
+#homePage .container {
+    min-height: 100%;
+}
+
+#homePage .hero-wrap {
+    flex: 1;
+    display: flex;
+}
+
+#homePage .hero-card,
+body.dark #homePage .hero-card,
+body.battery-saver #homePage .hero-card {
+    flex: 1;
+    min-height: 210px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    align-content: center;
+    justify-items: center;
+    padding: 8px 0;
+    border: none;
+    border-radius: 0;
+    background: none;
+    box-shadow: none;
+    -webkit-user-select: none;
+    user-select: none;
+    cursor: pointer;
+}
+
+#homePage .hero-card.live {
+    padding: 8px 0;
+}
+
+/* the whole naam area shrinking under a tap read as the page lurching: no press depth here */
+#homePage .hero-card {
+    --ps: 1;
+}
+
+/* no card for Start's ring to leave from */
+#homePage .hero-card.ignite::after {
+    display: none;
+}
+
+#homePage .hero-naam {
+    grid-column: 2;
+    grid-row: 1;
+}
+
+#homePage .hero-count {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    margin-top: 8px;
+}
+
+#homePage .hero-count {
+    position: static;
+}
+
+#homePage .hero-progress {
+    position: relative;
+    left: auto;
+    bottom: auto;
+    grid-column: 1 / -1;
+    grid-row: 3;
+    margin: 10px 0 0;
+}
+
+/* the two tiles, compact: label, then value; the arrow or switch in the corner */
+#homePage .remind-tile {
+    position: relative;
+    min-height: 0;
+    padding: 12px 14px 13px;
+    border-radius: 20px;
+}
+
+#homePage .tile-top {
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    height: auto;
+    margin: 0;
+}
+
+#homePage .tile-ic,
+#homePage .day-icon {
+    display: none;
+}
+
+/* room for what sits in the corner: the switch is wide, the arrow small */
+#homePage .tile-cap {
+    margin-top: 0;
+    padding-right: 44px;
+}
+
+#homePage #intervalTile .tile-cap {
+    padding-right: 14px;
+}
+
+#homePage .tile-val {
+    height: 26px;
+    margin-top: 3px;
+}
+
+#homePage .tile-big b {
+    font-size: 22px;
+}
+
+#homePage .tile-hours {
+    padding-top: 0;
+    font-size: 17px;
+    line-height: 26px;
+}
+
+/* Start, by the thumb: the full width again, in white (below) */
+#homePage .cta {
+    flex: none;
+    height: 56px;
+}
+
+/* white, like the cards (the card colour in dark), with ink words: the
+   naam is the loud thing on Home now. Stop keeps its grey. */
+#homePage .cta:not(.stop),
+body.dark #homePage .cta:not(.stop) {
+    color: var(--ink);
+    background: var(--card);
+    background-image: none;
+    box-shadow: var(--paper-hi), var(--paper-shadow);
+}
+
+/* the naam sheet */
+#naamSheet .sect {
+    padding-bottom: 4px;
+}
+
+/* ---------- TAB BAR: ICONS ON A SOFT SLIDING PILL ----------
+   Just the four icons: the current one in ink on a soft grey pill, the rest
+   grey. The pill still slides from tab to tab and stretches as it goes
+   (app.js initNavThumb), only quiet now instead of solid ink. No labels on
+   screen (they stay for screen readers). */
+.nav-thumb {
+    background: rgba(0, 0, 0, .055);
+    background-image: none;
+    box-shadow: none;
+}
+
+body.dark .nav-thumb {
+    background: rgba(255, 255, 255, .1);
+}
+
+.nav-btn>span:last-child {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+.nav.has-thumb .nav-btn.active,
+.nav-btn.active {
+    color: var(--ink);
+}
+
+.nav-btn.active .nav-ic::before {
+    display: none;
+}
+
+/* ---------- THE NAAM SHEET: A LARGE-TYPE LIST ----------
+   No tiles: the naams in big type, one per line, like a magazine's contents
+   page. The chosen one in ink with a small dot after it, the rest soft grey;
+   "Add your own" a quiet line at the foot. The heading is a small, spaced
+   label. Declared under #naamSheet so it overrides the tile grid (and its
+   gliding pill), which nothing else uses now. */
+#naamSheet .modal-content {
+    padding-left: 26px;
+    padding-right: 22px;
+}
+
+#naamSheet .sheet-head h2.naam-head,
+#naamSheet .naam-head span {
+    font-family: var(--font);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    color: var(--ink-2);
+}
+
+#naamSheet .naam-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    padding-bottom: 6px;
+}
+
+#naamSheet .naam-thumb {
+    display: none;
+}
+
+#naamSheet .naam-grid .naam-btn,
+#naamSheet .naam-grid.has-thumb .naam-btn,
+#naamSheet .naam-grid.has-custom .naam-btn {
+    position: relative;
+    display: block;
+    grid-column: auto;
+    height: auto;
+    min-height: 0;
+    max-width: 100%;
+    padding: 3px 0;
+    font-family: var(--font-naam);
+    font-size: 38px;
+    font-weight: 400;
+    line-height: 1.3;
+    text-align: left;
+    white-space: normal;
+    color: var(--ink-3);
+    background: none;
+    border-radius: 0;
+    box-shadow: none;
+    transition: color .3s var(--ios), scale .38s cubic-bezier(.2, 1.08, .4, 1);
+    --ps: .98;
+}
+
+#naamSheet .naam-grid .naam-btn::before {
+    display: none;
+}
+
+/* every naam at full size except the longest, which stays on one line, a
+   step smaller (down to 320px-wide phones) — their own naam, which can be any
+   length, keeps its smaller size and wraps on even lines */
+#naamSheet .naam-grid .naam-btn {
+    text-wrap: balance;
+}
+
+#naamSheet #naamGrid .naam-btn[data-naam="राधा वल्लभ श्री हरिवंश"] {
+    font-size: min(35px, 9.6vw);
+    white-space: nowrap;
+}
+
+#naamSheet #naamGrid .naam-btn.custom {
+    font-size: 26px;
+}
+
+#naamSheet .naam-grid .naam-btn.active {
+    color: var(--ink);
+}
+
+/* the dot after the chosen naam — inline, so on a two-line naam it follows
+   the last word instead of floating at the edge */
+#naamSheet .naam-btn::after {
+    content: '';
+    display: inline-block;
+    vertical-align: .22em;
+    margin-left: 12px;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--ink);
+    opacity: 0;
+    transform: scale(.3);
+    transition: opacity .25s var(--ios), transform .35s var(--out);
+}
+
+#naamSheet .naam-btn.active::after {
+    opacity: 1;
+    transform: none;
+}
+
+/* under the finger, a grey naam darkens a touch */
+#naamSheet .naam-grid .naam-btn.pressed:not(.active) {
+    color: var(--ink-2);
+    background: none;
+}
+
+#naamSheet .naam-add {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    height: auto;
+    margin-top: 12px;
+    padding: 6px 0;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--ink);
+    border: none;
+    background: none;
+}
+
+#naamSheet .naam-add.pressed {
+    background: none;
+    opacity: .55;
+}
+
+#naamSheet .naam-add .ic {
+    font-size: 17px;
+}
+
+.naam-add-label {
+    display: none;
+}
+
+#naamSheet .naam-add-label {
+    display: inline;
+}
+
+/* ---------- ADD YOUR OWN: SILVER GLINTS ----------
+   A slow silver sheen crosses the label, and small silver beads and
+   four-point sparks rise and twinkle around it — only while the sheet is
+   open, so a closed sheet costs nothing. */
+#naamSheet .naam-add-label {
+    position: relative;
+    color: transparent;
+    background: linear-gradient(100deg, var(--ink) 38%, var(--silver-sheen) 50%, var(--ink) 62%) 100% 0 / 300% 100%;
+    -webkit-background-clip: text;
+    background-clip: text;
+}
+
+#naamSheet.show .naam-add-label {
+    animation: addSheen 3.6s var(--ios) .5s infinite;
+}
+
+@keyframes addSheen {
+    0% { background-position: 100% 0; }
+    55%, 100% { background-position: 0 0; }
+}
+
+.add-glints {
+    position: absolute;
+    inset: -12px -20px -10px -34px;   /* reaches back over the + as well */
+    pointer-events: none;
+    filter: drop-shadow(0 0 3px var(--silver-glow));
+}
+
+.add-glints i {
+    position: absolute;
+    left: var(--x);
+    top: var(--y);
+    width: var(--s);
+    height: var(--s);
+    border-radius: 50%;
+    background: radial-gradient(circle at 34% 30%, #FFFFFF 0 20%, var(--silver-1) 46%, var(--silver-2) 100%);
+    opacity: 0;
+    transform: scale(.2);
+}
+
+/* the sparks: the same four-point star Make voice wears, cut from silver */
+.add-glints i.spark {
+    border-radius: 0;
+    background: linear-gradient(135deg, #FFFFFF 10%, var(--silver-1) 45%, var(--silver-2) 100%);
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.6c.5 4.7 2.6 6.9 7.4 7.4.5.1.5.8 0 .9-4.8.5-6.9 2.7-7.4 7.4-.1.5-.8.5-.9 0-.5-4.7-2.6-6.9-7.4-7.4-.5-.1-.5-.8 0-.9 4.8-.5 6.9-2.7 7.4-7.4.1-.5.8-.5.9 0z'/%3E%3C/svg%3E") center / contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.6c.5 4.7 2.6 6.9 7.4 7.4.5.1.5.8 0 .9-4.8.5-6.9 2.7-7.4 7.4-.1.5-.8.5-.9 0-.5-4.7-2.6-6.9-7.4-7.4-.5-.1-.5-.8 0-.9 4.8-.5 6.9-2.7 7.4-7.4.1-.5.8-.5.9 0z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+#naamSheet.show .add-glints i {
+    animation: addGlint var(--t, 3s) ease-in-out var(--d, 0s) infinite;
+}
+
+@keyframes addGlint {
+    0% { opacity: 0; transform: translateY(5px) scale(.2) rotate(0deg); }
+    30% { opacity: 1; transform: translateY(0) scale(1) rotate(25deg); }
+    60% { opacity: .85; transform: translateY(-4px) scale(.85) rotate(45deg); }
+    100% { opacity: 0; transform: translateY(-10px) scale(.2) rotate(70deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #naamSheet.show .naam-add-label,
+    #naamSheet.show .add-glints i {
+        animation: none;
+    }
+
+    .add-glints i {
+        opacity: .7;
+        transform: none;
+    }
+}
+
+/* Home's naam reads as a menu title: a small chevron just after it says
+   "tap to choose another", the way a title with a dropdown does. The naam
+   stays centred; the chevron hangs in the column to its right. */
+.hero-chev {
+    grid-column: 3;
+    grid-row: 1;
+    justify-self: start;
+    align-self: center;
+    margin: 6px 0 0 6px;
+    font-size: 22px;
+    stroke-width: 2.4;
+    color: var(--ink-2);
+    transition: transform .3s var(--out), color .2s var(--ios);
+}
+
+/* under the finger, the chevron nudges down, as if opening */
+#homePage .hero-card.pressed .hero-chev {
+    color: var(--ink);
+    transform: translateY(2px);
+}
+
+/* ---------- HOME: THE RUNNING GLOW, HOLOGRAPHIC ----------
+   While reminders run, a soft holographic sheen sits behind the naam instead
+   of the old gold diya warmth: pink, gold, mint, sky and lilac in one
+   diagonal band, like foil catching the light, its edges fading to nothing
+   (a radial mask, no blur filter). It turns and swells slowly, so the colours
+   drift across the naam; only transform and opacity move, on the GPU. Still
+   in battery saver (the rule above stops its animation). */
+#homePage .hero-card::before {
+    width: 320px;
+    height: 230px;
+    margin: -115px 0 0 -160px;
+    border-radius: 50%;
+    background: linear-gradient(115deg, #ff7ab8 0%, #ffcb52 20%, #6fe6a8 40%, #63b6ff 60%, #ad85ff 80%, #ff7ab8 100%);
+    -webkit-mask-image: radial-gradient(closest-side, #000 18%, rgba(0, 0, 0, .55) 52%, transparent 100%);
+    mask-image: radial-gradient(closest-side, #000 18%, rgba(0, 0, 0, .55) 52%, transparent 100%);
+}
+
+#homePage .hero-card.live::before {
+    opacity: .62;
+    animation: holoDrift 10s ease-in-out 1.2s infinite alternate;
+}
+
+body.dark #homePage .hero-card.live::before {
+    opacity: .55;
+}
+
+@keyframes holoDrift {
+    from {
+        transform: rotate(-10deg) scale(.96);
+    }
+
+    to {
+        transform: rotate(14deg) scale(1.08);
+    }
+}
+
+body.battery-saver #homePage .hero-card.live::before {
+    animation: none;
+}
+
+/* ---------- HOME: START'S HOLO ICON ----------
+   The white Start gets one spot of colour: its play icon sits on a small
+   circle of chrome holo foil, a quiet echo of the glow it sets running, at the
+   pill's left, with "Start" centred in the rest. Stop keeps its plain look. */
+#homePage .cta:not(.stop) {
+    justify-content: flex-start;
+    gap: 0;
+    padding-left: 10px;
+}
+
+#homePage .cta:not(.stop) .ic {
+    width: 36px;
+    height: 36px;
+    margin: 0;
+    padding: 10px 9px 10px 11px;
+    /* chrome holo: silvery foil with soft flashes of colour, like a holographic
+       card; light, so the play icon is ink */
+    color: #0b0b0b;
+    border-radius: 50%;
+    background: conic-gradient(from 140deg, #e8e8f0, #b9c2d9, #ffd6f0, #c9f2ff, #f3f3f7, #d6c8ff, #e8e8f0);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .7), inset 0 -2px 4px rgba(120, 130, 170, .25), 0 4px 10px -5px rgba(90, 100, 150, .45);
+}
+
+#homePage .cta:not(.stop) span {
+    flex: 1;
+    margin-right: 46px;
+    text-align: center;
+}
+
+/* ---------- THE START FLIGHT ----------
+   Pressing Start: a soft holo orb and coloured motes arc from Start's icon up
+   into the naam (app.js flyHolo), and only then does the glow light — while
+   they fly, .charging holds the glow off. */
+.holo-fly {
+    position: fixed;
+    inset: 0;
+    z-index: 300;
+    pointer-events: none;
+    overflow: hidden;
+}
+
+.holo-orb,
+.holo-mote {
+    position: absolute;
+    border-radius: 50%;
+    will-change: transform, opacity;
+}
+
+.holo-orb {
+    background:
+        radial-gradient(closest-side, rgba(255, 255, 255, .95), rgba(255, 255, 255, 0) 70%),
+        conic-gradient(from 200deg, #ff7ab8, #ffcb52, #6fe6a8, #63b6ff, #ad85ff, #ff7ab8);
+    -webkit-mask-image: radial-gradient(closest-side, #000 55%, transparent 100%);
+    mask-image: radial-gradient(closest-side, #000 55%, transparent 100%);
+}
+
+.holo-mote {
+    background: radial-gradient(closest-side, #fff, var(--c) 45%, transparent 100%);
+}
+
+#homePage .hero-card.charging::before,
+body.dark #homePage .hero-card.charging::before {
+    opacity: 0;
+    animation: none;
+}
+
+/* ---------- LOOK SHEET ----------
+   The moon opens it: Light / Dark on a segmented pill, then the wallpapers as
+   small portrait tiles — Plain first — four to a row. The one in use wears an
+   ink ring. */
+.look-mode {
+    margin-bottom: 4px;
+}
+
+.wp-cap {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink-2);
+    margin: 2px 2px -4px;
+}
+
+.wp-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.wp-tile {
+    position: relative;
+    aspect-ratio: 3 / 4;
+    border-radius: 14px;
+    /* the previews show the top of each photo, where the faces and crowns are */
+    background: var(--card) center 18% / cover no-repeat;
+    box-shadow: 0 0 0 .5px rgba(0, 0, 0, .08);
+    transition: box-shadow .2s var(--ios);
+    --ps: .94;
+}
+
+/* a shorter phone: square tiles, so all three rows fit without scrolling */@media (max-height: 720px) {    .wp-tile {        aspect-ratio: 1;    }}
+.wp-tile.active {
+    box-shadow: 0 0 0 2px var(--bg-3), 0 0 0 4px var(--ink);
+}
+
+/* Plain: the app as it is, half light and half dark */
+.wp-plain {
+    display: grid;
+    place-items: end center;
+    padding-bottom: 8px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #F2F2F7 50%, #1C1C1E 50%);
+}
+
+.wp-plain span {
+    padding: 2px 8px;
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #000;
+    background: rgba(255, 255, 255, .85);
+    border-radius: var(--r-pill);
+}
+
+/* Their own photo: one wide, short banner under the grid. Empty, a quiet
+   dashed card asking for a photo; chosen, the photo itself, darkened on the
+   left so the words read on any picture. Worn, it takes the same ink ring. */
+.wp-own {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    min-height: 68px;
+    padding: 12px 14px;
+    text-align: left;
+    color: var(--ink);
+    background: var(--card) center / cover no-repeat;
+    border-radius: 16px;
+    box-shadow: inset 0 0 0 1.5px rgba(128, 128, 128, .28);
+    overflow: hidden;
+    transition: box-shadow .2s var(--ios);
+    --ps: .97;
+}
+
+.wp-own:not(.has) {
+    background-image: none;
+    box-shadow: none;
+    outline: 1.5px dashed rgba(128, 128, 128, .45);
+    outline-offset: -1.5px;
+}
+
+/* a chosen photo: a dark wash from the left keeps the words readable */
+.wp-own.has {
+    color: #fff;
+    box-shadow: 0 0 0 .5px rgba(0, 0, 0, .08);
+}
+
+.wp-own.has::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(0, 0, 0, .62), rgba(0, 0, 0, .25) 60%, rgba(0, 0, 0, .1));
+}
+
+.wp-own.active {
+    box-shadow: 0 0 0 2px var(--bg-3), 0 0 0 4px var(--ink);
+}
+
+.wp-own > * {
+    position: relative;
+}
+
+.wp-own-ic {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 40px;
+    height: 40px;
+    font-size: 19px;
+    color: #fff;
+    background: linear-gradient(140deg, #FFB347, var(--accent) 55%, #E2453C);
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(255, 107, 0, .3);
+}
+
+.wp-own-text {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    flex: 1;
+    min-width: 0;
+}
+
+.wp-own-text b {
+    font-size: 15.5px;
+    font-weight: 600;
+}
+
+.wp-own-text span {
+    font-family: var(--font-dev);
+    font-size: 13px;
+    color: var(--ink-2);
+}
+
+.wp-own.has .wp-own-text span {
+    color: rgba(255, 255, 255, .8);
+}
+
+.wp-own-chip {
+    flex: none;
+    padding: 6px 12px;
+    font-family: var(--font-dev);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--on-ink);
+    background: var(--ink);
+    border-radius: var(--r-pill);
+}
+
+.wp-own.has .wp-own-chip {
+    color: #000;
+    background: rgba(255, 255, 255, .88);
+}
+
+/* ---------- WALLPAPER ----------
+   The photo sits fixed behind every screen, a soft darkening over it where
+   text and the tab bar sit. The page fills go clear and the cards turn to
+   frosted glass, so the light shows through them. Sheets stay solid. */
+.wp-layer {
+    display: none;
+}
+
+body.wallpaper {
+    background: #000;
+}
+
+body.wallpaper .wp-layer {
+    display: block;
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: #000 center / cover no-repeat;
+}
+
+body.wallpaper .wp-layer::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(rgba(0, 0, 0, .45), rgba(0, 0, 0, .12) 30%, rgba(0, 0, 0, .12) 60%, rgba(0, 0, 0, .55));
+}
+
+body.dark.wallpaper {
+    --bg: transparent;
+    --card: rgba(16, 16, 20, .42);
+    --bg-2: rgba(255, 255, 255, .10);
+    --line: rgba(255, 255, 255, .10);
+    --line-2: rgba(255, 255, 255, .08);
+}
+
+body.wallpaper :is(.remind-tile, #homePage .cta:not(.stop), .cta.secondary, .nav, .group, .split,
+    .h-pill, .empty, .seg, .counter-dropdown, .legal-list, .ghost, .ghost-cta, .naam-btn) {
+    -webkit-backdrop-filter: blur(22px) saturate(1.3);
+    backdrop-filter: blur(22px) saturate(1.3);
+}
+
+body.wallpaper :is(.hero-naam, .big-title, .wordmark, .group-cap) {
+    text-shadow: 0 2px 18px rgba(0, 0, 0, .45);
+}
+
+/* battery saver: no live blur — the cards just go a little more solid */
+body.wallpaper.battery-saver {
+    --card: rgba(16, 16, 20, .72);
+}
+
+body.wallpaper.battery-saver :is(.remind-tile, #homePage .cta:not(.stop), .cta.secondary, .nav, .group, .split,
+    .h-pill, .empty, .seg, .counter-dropdown, .legal-list, .ghost, .ghost-cta, .naam-btn) {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+}
+
+/* On a wallpaper the rainbow mala in the header fought the photo's own
+   colours: it turns to soft white light instead, the same mala in silver. */
+body.wallpaper .nav-head .brand-mala:not(.bm-glint) {
+    filter: grayscale(1) brightness(1.55) contrast(.92) drop-shadow(0 1px 8px rgba(0, 0, 0, .45));
+}
+
+/* ---------- WHAT'S NEW ----------
+   The update popup's rainbow card, with the new things as rows: a picture or
+   an icon, the name, one line on where to find it. */
+.wn-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 12px 0 20px;
+    text-align: left;
+}
+
+.wn-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.wn-thumb,
+.wn-ic {
+    flex: none;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+}
+
+.wn-thumb {
+    background: #000 center 18% / cover no-repeat;
+}
+
+.wn-ic {
+    display: grid;
+    place-items: center;
+    font-size: 20px;
+    color: var(--ink);
+    background: var(--bg-2);
+}
+
+.wn-text {
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+    min-width: 0;
+    font-family: var(--font-dev);
+}
+
+.wn-text b {
+    font-size: 15.5px;
+    font-weight: 600;
+    color: var(--ink);
+}
+
+.wn-text span {
+    font-size: 13.5px;
+    line-height: 1.4;
+    color: var(--ink-2);
+}
+
+/* ---------- THE MALA'S RAINBOW LIGHT (wallpaper on) ----------
+   A full-colour copy of the mark sits over the silver one, seen only through
+   a lit arc that travels once round the ring, bead by bead, the way a mala
+   turns in the fingers. The lap ends on the right, toward the name, and the
+   light flows on into "Naam" (the wordmark's foil). One 7 s cycle for both:
+   about two seconds round the mala, then the name, then a long rest. */
+@property --gl {
+    syntax: '<angle>';
+    inherits: false;
+    initial-value: -355deg;
+}
+
+.brand-mark {
+    position: relative;
+    flex: none;
+    display: flex;
+}
+
+.brand-mark .bm-glint {
+    display: none;
+}
+
+body.wallpaper .brand-mark .bm-glint {
+    display: block;
+    position: absolute;
+    left: 0;
+    top: 0;
+    pointer-events: none;
+    opacity: 0;
+    filter: brightness(1.2) saturate(1.25) drop-shadow(0 0 5px rgba(255, 255, 255, .4));
+    /* the ring's centre in the mark's box; the lit arc is ~70° of it */
+    -webkit-mask: conic-gradient(from var(--gl) at 49% 61%, transparent 0deg, #000 30deg, #000 75deg, transparent 110deg, transparent 360deg);
+    mask: conic-gradient(from var(--gl) at 49% 61%, transparent 0deg, #000 30deg, #000 75deg, transparent 110deg, transparent 360deg);
+    animation: malaFlow 7s cubic-bezier(.45, 0, .35, 1) 1.2s infinite;
+}
+
+@keyframes malaFlow {
+    0% {
+        --gl: -355deg;
+        opacity: 0;
+    }
+
+    4% {
+        opacity: 1;
+    }
+
+    28% {
+        opacity: 1;
+    }
+
+    32%,
+    100% {
+        --gl: 5deg;
+        opacity: 0;
+    }
+}
+
+/* the light reaches "Naam" just as its lap round the mala ends */
+body.wallpaper .wm-a b {
+    animation-duration: 7s;
+    animation-delay: 3.2s;
+}
+
+body.battery-saver .brand-mark .bm-glint {
+    display: none;
+}
+
+/* ---------- THE HOLO MALA ----------
+   Once its foil has loaded, the header mala is a holographic sticker (a
+   canvas, app.js setupHoloMala) in place of the drawn mark. Its width and
+   proportions come from the baked foil (the mala at the mark's width, the
+   die-cut edge round it). The silver-and-glint treatment of wallpapers stands
+   down: the foil brings its own light. */
+.brand-mark .holo-mala {
+    display: none;
+}
+
+.brand-mark.holo .holo-mala {
+    display: block;
+    flex: none;
+    height: auto;
+    transform: translateY(-5px);
+}
+
+body .brand-mark.holo :is(.brand-mala, .bm-glint) {
+    display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body.wallpaper .brand-mark .bm-glint {
+        display: none;
+    }
+}

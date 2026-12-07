@@ -1,0 +1,45 @@
+name = "naam-jaap-voice"
+main = "src/index.js"
+compatibility_date = "2025-06-01"
+
+[vars]
+# The voices people can pick in the app: key → ElevenLabs Voice ID
+# (Voices → ⋯ → Copy voice ID). The app sends the key; the first is the default.
+# Adding one here also needs a button for it in the app's voice picker.
+VOICES = '{"maharaj": "EkmCi3DYzZBJv8iVg8ET", "devi": "TYGSqdZstFisFDiqGwSY"}'
+MODEL_ID = "eleven_v3"
+# How every naam is said. {naam} becomes the person's naam; the [tags] set the
+# mood and aren't spoken. Change it here and run `npx wrangler deploy` — no app
+# update needed. Other moods: "[softly] [warmly] {naam}…", "[cheerfully] {naam}!"
+VOICE_PROMPT = "[calm] [reverently] {naam}."
+# A voice's own tone, by its key in VOICES; voices not listed use VOICE_PROMPT
+# (Maharaj ji: soft and slow).
+VOICE_PROMPTS = '{"maharaj": "[softly] [slowly] {naam}.", "devi": "{naam}."}'
+# Backup when ElevenLabs can't make a voice (account off, out of credits, cap
+# used): Google Cloud Chirp 3 HD, real Hindi voices per key. Needs the
+# GOOGLE_TTS_KEY secret (see README); without it this step is skipped.
+# The first in each list is the usual voice; Redo in the app steps to the
+# next, and after the last goes back to the first.
+# All Chirp 3 HD voices — male: Achird, Algenib, Algieba, Alnilam, Charon,
+# Enceladus, Fenrir, Iapetus, Orus, Puck, Rasalgethi, Sadachbia, Sadaltager,
+# Schedar, Umbriel, Zubenelgenubi; female: Achernar, Aoede, Autonoe,
+# Callirrhoe, Despina, Erinome, Gacrux, Kore, Laomedeia, Leda, Pulcherrima,
+# Sulafat, Vindemiatrix, Zephyr. Write them as hi-IN-Chirp3-HD-<Name>.
+GOOGLE_VOICES = '{"maharaj": ["hi-IN-Chirp3-HD-Charon", "hi-IN-Chirp3-HD-Orus", "hi-IN-Chirp3-HD-Fenrir", "hi-IN-Chirp3-HD-Puck"], "devi": ["hi-IN-Chirp3-HD-Aoede", "hi-IN-Chirp3-HD-Kore", "hi-IN-Chirp3-HD-Leda", "hi-IN-Chirp3-HD-Zephyr"]}'
+# Speaking rate per voice, 0.25–2.0 (1 = normal): Male a little slower
+GOOGLE_RATES = '{"maharaj": 0.85, "devi": 0.9}'
+# new voices per day: per phone, per network (IP), ElevenLabs for the whole
+# app (the most one day can cost), and Google for the whole app (kept far
+# inside its free million characters a month)
+PER_DEVICE = "30"
+PER_IP = "60"
+DAILY_CAP = "300"
+GOOGLE_DAILY_CAP = "800"
+
+# Daily counters, and every voice made (kept so the same naam is never paid
+# for twice). Create it once with:
+#   npx wrangler kv namespace create LIMITS
+# and paste the id it prints below.
+[[kv_namespaces]]
+binding = "LIMITS"
+id = "e31b3ff0a49143e0abb60ef08413429a"

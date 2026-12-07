@@ -1,0 +1,30 @@
+# Dependencies and build output
+node_modules/
+www/
+*.aab
+*.apk
+release/
+android/app/release/
+android/build_log.txt
+android/.idea/
+
+# Secrets: never commit these
+.env
+.env.*
+*.keystore
+*.jks
+keystore.properties
+local.properties
+voice-server/.dev.vars
+voice-server/.wrangler/
+
+# Local tooling
+.claude/
+
+# Design work and marketing (not app source)
+/_*
+artifacts/
+logo-concepts/
+store/
+promo/
+icons/icon-backup-*/
